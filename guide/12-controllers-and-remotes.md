@@ -69,6 +69,7 @@ Phones and tablets on the same network can open your Touch pages in their browse
 3. Open the address on the phone and type the code.
 
 - Remotes show the Touch pages and can play them, but can't edit the show.
+- On a phone, the page reflows into a few wide columns of big buttons, upright or sideways, and scrolls when it runs long. Swipe anywhere to scroll, even over buttons: a tap plays a button when you lift your finger, and holding one presses it (for Flash). Faders, pads and wheels still take the touch, so start a scroll on a button or a gap. *(Coming in the next version.)*
 - **New code** makes a new random code and disconnects every phone.
 - Too many wrong codes make that phone wait.
 - The remote uses plain HTTP, so **use a network only your crew joins**, not venue or guest Wi-Fi.
