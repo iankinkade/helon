@@ -8,7 +8,7 @@ Scenes sit as tiles in the **scene bank** at the top of **Control**. **Click a t
 
 The bank toolbar has:
 
-- The **bank** menu (**Demo ▾** in the picture): switch, add, rename or delete banks.
+- The **bank** menu (**Demo ▾** in the picture): switch, add, rename, or delete banks.
 - The **transport** for the selected scene: pause, previous step, next step.
 - **Auto**, the Autopilot (see below).
 - **+**: record the programmer as a new Static scene.
@@ -73,7 +73,7 @@ Select a tile to see its settings under the bank:
 - **In** and **Out**: the fade in and fade out times, in seconds.
 - **Prio** (priority): higher wins over lower scenes, and equal priorities merge. The programmer is always on top.
 - **Dim**: scales the scene's intensity.
-- **Speed**: 0.1× to 10×. Scales fades, waits and the scene's effects.
+- **Speed**: 0.1× to 10×. Scales fades, waits, and the scene's effects.
 - **Phase**: how far the effects spread across the fixtures, from 0° (all together) to 360° (one full cycle).
 - **Size**: 0–200%. Scales every effect in the scene.
 - The effects in its FX rack, each with an on/off switch, its beats, and **Edit…**.
@@ -84,19 +84,19 @@ Double-click a knob to reset it.
 
 **Playback ▾** holds the rest:
 
-- **Order**: **Forward**, **Reverse**, **Bounce** or **Random**.
+- **Order**: **Forward**, **Reverse**, **Bounce**, or **Random**.
 - **Drive**, which sets what moves the scene to its next step:
   - **Time**: its own fades and waits.
   - **Beats**: fades and waits in beats of the show tempo.
   - **Audio**: each audio transient moves to the next step (the audio input is set in Settings → MIDI / Audio / BPM).
-  - **Beat GO**: each Beat GO press (the **GO** in the top bar, a key or a Touch button) moves to the next step.
-- **Fade curve**: **Linear**, **S-curve**, **Exponential** or **Logarithmic**.
+  - **Beat GO**: each Beat GO press (the **GO** in the top bar, a key, or a Touch button) moves to the next step.
+- **Fade curve**: **Linear**, **S-curve**, **Exponential**, or **Logarithmic**.
 - **Loops**: how many passes before the run ends. Empty loops forever.
 - **End**: **Stay on the last step**, stop, or **Auto-jump**, which starts another scene when the run ends.
 - **Release**: when the scene stops by itself:
   - **On next scene**: stops by itself when another scene starts.
   - **Normal**: stops when you stop it, or by Solo and its solo group.
-  - **Never**: Solo, solo groups and other scenes never stop it. Its own tile, Stop all and Panic still do.
+  - **Never**: Solo, solo groups, and other scenes never stop it. Its own tile, Stop all, and Panic still do.
 - **Solo group**: scenes in the same group stop each other when started. Use it for "one color at a time" banks.
 - **Intensity: HTP or LTP**:
   - **HTP**: highest takes precedence among scenes of equal priority.
@@ -109,7 +109,7 @@ Every playing scene and the programmer are **merged** each frame:
 1. A higher **priority** wins over a lower one.
 2. Among equal priorities, intensity merges by **HTP** or **LTP** (per scene). Other values (color, position…) go to the scene started last.
 3. The **programmer** in LIVE is always on top.
-4. Then the **mixer** applies, then the **Grand Master**, then each fixture's dimmer curve, floor and ceiling.
+4. Then the **mixer** applies, then the **Grand Master**, then each fixture's dimmer curve, floor, and ceiling.
 
 ## Autopilot
 
@@ -136,7 +136,7 @@ On its own, it blends the **first step** of each scene.
 
 ### Scene morphing
 
-With **Morph** on, the fader plays A and B **itself**, including their steps, timelines and effects, and blends what they output. Turn it on in **Edit → Settings → General → Features → Scene morphing**, then press **Morph** next to the fader.
+With **Morph** on, the fader plays A and B **itself**, including their steps, timelines, and effects, and blends what they output. Turn it on in **Edit → Settings → General → Features → Scene morphing**, then press **Morph** next to the fader.
 
 - You don't need to start A or B. The fader plays them itself, and they don't show as playing in the bank.
 - A side plays while the fader is away from the other end, and starts from its beginning when you bring it in.
@@ -154,7 +154,7 @@ With **Morph** on, the fader plays A and B **itself**, including their steps, ti
 | **FRZ** | FX Freeze: holds every effect where it is. |
 | **GO** | Beat GO: steps the playing scenes driven by Beat GO. |
 | **TAP** / **T** | Tap tempo. |
-| **Panic** | Stops every scene and the crossfader, releases the programmer and raw channel edits, and turns off Highlight, test patterns and Channel Check. |
+| **Panic** | Stops every scene and the crossfader, releases the programmer and raw channel edits, and turns off Highlight, test patterns, and Channel Check. |
 
 ## Tempo
 
@@ -162,6 +162,6 @@ The show tempo drives effects and beat-timed steps. Set where it comes from in *
 
 - **Tap**: the **TAP** button or the **T** key. You can also type a BPM.
 - **Audio**: beat detection on an audio input (a line in or a microphone).
-- **MIDI clock**: from a DJ mixer, a DAW or a drum machine. The settings page has a monitor showing the incoming clock.
+- **MIDI clock**: from a DJ mixer, a DAW, or a drum machine. The settings page has a monitor showing the incoming clock.
 
 Next: [Effects →](08-effects.md)

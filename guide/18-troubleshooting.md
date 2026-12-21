@@ -5,10 +5,10 @@
 Work down this list:
 
 1. **Is output on?** The status bar says **No output** when no protocol is on. Turn on Art-Net or sACN in **Setup → Output**, or give your USB interface a universe in **Settings → Devices**.
-2. **Is something playing?** Check the Grand Master (**GM**) is up and **BO** (blackout) is off. Press a scene, or raise Intensity in the programmer.
+2. **Is something playing?** Check that the Grand Master (**GM**) is up and **BO** (blackout) is off. Press a scene, or raise Intensity in the programmer.
 3. **Right network card?** In **Setup → Output → Network interface**, pick the card that is connected to the lighting network, especially if you also have Wi-Fi.
 4. **Same subnet?** The computer and the nodes must be on the same subnet. For example, a computer at `192.168.1.20` can't reach a node at `2.0.0.10` unless you add a matching address. Check the node's address on its screen or in its manual.
-5. **Does the node show up?** **Setup → Output → Art-Net nodes** lists the nodes that answered. If yours is missing, check the cable, the subnet and the firewall (below). As a test, add it by IP address in **Settings → Devices**.
+5. **Does the node show up?** **Setup → Output → Art-Net nodes** lists the nodes that answered. If yours is missing, check the cable, the subnet, and the firewall (below). As a test, add it by IP address in **Settings → Devices**.
 6. **Universe numbers match?** Helon counts universes from 1. Art-Net counts port addresses from 0, so Helon's universe 1 is Art-Net 0:0:0 by default. Check **Universe 1 = port address** on the Output page and the node's port settings.
 7. **Fixture address and mode match?** The fixture's own menu must show the same start address and the same DMX mode as the patch. Use **Identify** and **Color test** on **Setup → Patch**: a wrong color means the wrong mode or channel order.
 8. **Is a fixture parked?** A parked channel holds its value whatever plays.
@@ -45,7 +45,7 @@ That is the [output alert](03-output-and-hardware.md#the-output-alert). Click it
 
 Effects follow the **BPM**. Check the tempo, the **FX** rate (double-click for 100%), and the scene's **Speed** knob. If the tempo comes from audio or MIDI clock, check the source in **Settings → MIDI / Audio / BPM**.
 
-## A song, video or model is missing
+## A song, video, or model is missing
 
 They are linked by path. Use **Relink…** where they are used, and keep them next to the show file from now on. **File → Check for missing files** lists everything missing.
 
@@ -71,13 +71,13 @@ The logs are in `%APPDATA%\Helon\logs` if you are asked for them.
 Not yet. Helon runs on Windows 10 and 11.
 
 **How many universes can I use?**
-Helon is built for rigs of a typical 16 universes, and handles 64 and more. The limit in practice is your network and your nodes.
+Helon is built for typical rigs of 16 universes, and it handles 64 or more. The limit in practice is your network and your nodes.
 
 **Can two people program at once?**
-Several windows can be open on one console: detach the layout, the scene bank or the visualizer to other screens. Phones and tablets can play Touch pages, but they can't edit.
+Several windows can be open on one console: detach the layout, the scene bank, or the visualizer to other screens. Phones and tablets can play Touch pages, but they can't edit.
 
 **Can I use my show on another computer?**
-Yes. Copy the `.lshow` file, with its songs, videos and models if it uses any. The fixture profiles travel inside the show.
+Yes. Copy the `.lshow` file, with its songs, videos, and models if it uses any. The fixture profiles travel inside the show.
 
 **Does Helon send anything about me over the internet?**
 Only two things go out. The online fixture library downloads public fixture files when you use it, and the update check downloads a version file from GitHub. Crash reports never leave your computer unless you send one.

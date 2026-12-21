@@ -6,7 +6,7 @@ Press **?** in Helon to see this list, along with the keys mapped in the current
 
 | Keys | Action |
 |---|---|
-| **Ctrl+K** | Search scenes, presets, groups, commands and settings |
+| **Ctrl+K** | Search scenes, presets, groups, commands, and settings |
 | **?** | The shortcuts list |
 | **Ctrl+Z** | Undo |
 | **Ctrl+Y** / **Ctrl+Shift+Z** | Redo |
@@ -34,7 +34,7 @@ Press **?** in Helon to see this list, along with the keys mapped in the current
 | **Del** | Delete the selected scene |
 | **Ctrl+R** | Rename |
 | **Ctrl+D** | Duplicate |
-| **Ctrl+E** | Edit (programmer, timeline or cue list editor) |
+| **Ctrl+E** | Edit (programmer, timeline, or cue list editor) |
 | **Ctrl+B** | Edit blind |
 | **Ctrl+C** / **Ctrl+V** | Copy / paste a scene |
 | **Alt+click** | Add the tile to the Touch page |
@@ -77,12 +77,12 @@ Press **?** in Helon to see this list, along with the keys mapped in the current
 
 | Keys | Action |
 |---|---|
-| **Del** | Delete the selected block, point or song |
+| **Del** | Delete the selected block, point, or song |
 | **Alt+drag** | Place freely (no snap) |
 | **Ctrl+wheel** | Zoom |
 
 ## Your own keys
 
-**Mappings → Map Keyboard** (Ctrl+Shift+K): click a scene, a preset or a button, then press a key. See [Controllers and remotes](12-controllers-and-remotes.md#keyboard).
+**Mappings → Map Keyboard** (Ctrl+Shift+K): click a scene, a preset, or a button, then press a key. See [Controllers and remotes](12-controllers-and-remotes.md#keyboard).
 
 Next: [OSC command reference →](17-osc-reference.md)

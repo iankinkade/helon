@@ -15,7 +15,7 @@ The two buttons at the top left of the panel set what the programmer works on:
 
 ## Selecting fixtures
 
-Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-layout) or on the patch grid. Double-click a group tab to select it in group order. **The order you select in matters**: fans, Shape curves and effects follow it.
+Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-layout) or on the patch grid. Double-click a group tab to select it in group order. **The order you select in matters**: fans, Shape curves, and effects follow it.
 
 ## The toolbar
 
@@ -41,7 +41,7 @@ Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-lay
 
 ## Attribute pages
 
-The pages down the left are **Dimmer**, **Color**, **Position**, **Gobo**, **Beam**, **Focus**, **Other**, **Fader** and **Shape**. A page is gray when no selected fixture has that kind of channel.
+The pages down the left are **Dimmer**, **Color**, **Position**, **Gobo**, **Beam**, **Focus**, **Other**, **Fader**, and **Shape**. A page is gray when no selected fixture has that kind of channel.
 
 ### Faders
 
@@ -56,8 +56,8 @@ Intensity, plus **OFF** to set it to zero. On fixtures with no dimmer channel, I
 
 ### Color
 
-- The **color wheel**, plus **hue**, **saturation** and **white**.
-- **Swatches**: white, warm white, red, orange, amber, yellow, green, cyan, light blue, blue, lavender, magenta and more.
+- The **color wheel**, plus **hue**, **saturation**, and **white**.
+- **Swatches**: white, warm white, red, orange, amber, yellow, green, cyan, light blue, blue, lavender, magenta, and more.
 - **Favorites**: **+** adds the current color. They are saved with the show. Right-click a favorite to remove it.
 - **Gels**: type a number or a name, like `201` or `steel blue`, to pick a color from a gel range. Screen colors are approximate.
 - **Color temperature**: warm and cool white fixtures crossfade their whites. Other fixtures take the color of white light at that temperature.
@@ -73,7 +73,7 @@ Helon mixes one target color into each fixture's own color system: RGB, RGBW, RG
 
 ### Gobo, Beam, Focus, Other
 
-Wheels show their slots with colors and gobo pictures. Click a slot to set it. Beam covers shutter, strobe, iris, zoom, prism and frost. Focus covers focus. Other holds everything else, including control channels. **Show control / reset / lamp channels** reveals the risky ones, and those ask before they send.
+Wheels show their slots with colors and gobo pictures. Click a slot to set it. Beam covers shutter, strobe, iris, zoom, prism, and frost. Focus covers focus. Other holds everything else, including control channels. **Show control / reset / lamp channels** reveals the risky ones, and those ask before they send.
 
 ### Fader
 
@@ -85,7 +85,7 @@ The **Shape** page spreads a look across the selection, from the first fixture t
 
 ![The Shape page](../docs/images/programmer-shape.png)
 
-- **Channel**: pick a channel and drag a curve. Each dot is a fixture. Presets: **Ramp up**, **Ramp down**, **V shape**, **Arch**, **Wave**, **Every other**, **Random** and **Flat**. **Low** and **High** set the range.
+- **Channel**: pick a channel and drag a curve. Each dot is a fixture. Presets: **Ramp up**, **Ramp down**, **V shape**, **Arch**, **Wave**, **Every other**, **Random**, and **Flat**. **Low** and **High** set the range.
 - **Color**: a gradient of two or more colors across the fixtures.
 - **Pan + tilt**: drag a line's two ends and its middle on the pad. The heads spread along it, and pulling the middle off the line makes an arc.
 - **Order** (pick order or layout order) and **Direction** set which fixture is first.
@@ -98,7 +98,7 @@ A **preset** stores the values of one kind (color, position, beam…) for the se
 
 - **+ Preset** records one from the selected fixtures' programmer values.
 - **Click** a preset to apply it to the selection.
-- **Right-click** to update it from the programmer, rename it or delete it.
+- **Right-click** to update it from the programmer, rename it, or delete it.
 
 Scenes that use a preset follow it. When you update a preset, every scene using it changes too. Deleting a preset leaves its scenes with its current values.
 

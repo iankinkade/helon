@@ -22,13 +22,13 @@ To map single cells of a multi-cell fixture, select the cells (right-click the f
 | **Linear** | A gradient that moves across | Colors, **Angle°** (0: left to right, 90: top to bottom), **Scale %** (how many times it repeats across) |
 | **Radial** | Rings from the middle out | Colors, Scale % |
 | **Plasma** | Soft, flowing color | Colors, Scale % |
-| **Text** | **Scrolling text** | The words (letters, digits and punctuation), **Height %**, which way it reads |
+| **Text** | **Scrolling text** | The words (letters, digits, and punctuation), **Height %**, and which way it reads |
 | **Metaballs** | Blobs that drift and merge | **How many blobs**, **Blob size** |
 | **Fire** | Flames rising up | **Flame detail** |
 | **Spectrum** | An audio spectrum analyzer | **Bars** across the mapping (the audio input is split into this many bands) |
 | **Video** | A video file, or a live screen or window | See below |
 
-Every pixel effect also has **Beats** (for one pass, at FX Rate 100%), **Phase°**, **Size %** (brightness, also scaled by the FX Size master) and **Direction** (forward, reverse, bounce).
+Every pixel effect also has **Beats** (for one pass, at FX Rate 100%), **Phase°**, **Size %** (brightness, also scaled by the FX Size master), and **Direction** (forward, reverse, bounce).
 
 A dimmer **Mapping** has **Low %** and **High %**: the dimmer where the effect is dark, and where it is bright.
 
@@ -38,7 +38,7 @@ A Mapping or Color Mapping can show a video across a matrix or strip. It is off 
 
 ### A video file
 
-Supported formats include MP4, WebM, MOV and MKV.
+Supported formats include MP4, WebM, MOV, and MKV.
 
 - **Choose video…** links the file. Like songs and models, it is **linked by path, not copied into the show**. Keep it next to the show file. **Relink…** finds a file that moved.
 - It loops on **its own clock, not the beat**. **Speed** goes from 0.25× to 4×.
@@ -47,7 +47,7 @@ Supported formats include MP4, WebM, MOV and MKV.
 
 ### A screen or window
 
-**Choose screen…** shows the screens and windows open now, with a small picture of each. The mapping shows the one you pick **live**. Use it for a media server, a visualizer, a browser or a VJ program.
+**Choose screen…** shows the screens and windows open now, with a small picture of each. The mapping shows the one you pick **live**. Use it for a media server, a visualizer, a browser, or a VJ program.
 
 - It is found again **by name**, so a program opened again next time still works.
 - If its window is closed, the mapping goes dark, and Helon looks for it again every few seconds.

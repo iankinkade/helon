@@ -4,18 +4,18 @@ Almost anything in Helon can be played from outside the mouse: keyboard keys, MI
 
 ## Mapping: the common pattern
 
-The **Mappings** menu has six modes: **Map Keyboard** (Ctrl+Shift+K), **Map MIDI** (Ctrl+Shift+M), **Map Touch** (Ctrl+Shift+T), **Map DMX** (Ctrl+Shift+D), **Map Ports** (Ctrl+Shift+P) and **Map OSC** (Ctrl+Shift+O). They all work the same way:
+The **Mappings** menu has six modes: **Map Keyboard** (Ctrl+Shift+K), **Map MIDI** (Ctrl+Shift+M), **Map Touch** (Ctrl+Shift+T), **Map DMX** (Ctrl+Shift+D), **Map Ports** (Ctrl+Shift+P), and **Map OSC** (Ctrl+Shift+O). They all work the same way:
 
 1. Turn the mode on. A banner shows across the window.
 2. **Click** what you want to control: a scene tile, a preset, a transport button, a mixer button or strip, BO, Panic, the Grand Master… Or use **Choose action…** for actions with no button, like **Next bank** or a cue list's GO.
-3. **Press** the key, pad or button, or move the fader.
+3. **Press** the key, pad, or button, or move the fader.
 4. Repeat for the next control. Press **Esc** to finish.
 
-Mapped controls show a small tag. The mode's panel lists every mapping, where you can edit, test (**Run this action now**) or remove each one.
+Mapped controls show a small tag. The mode's panel lists every mapping, where you can edit, test (**Run this action now**), or remove each one.
 
 ## Keyboard
 
-**Mappings → Map Keyboard** (Ctrl+Shift+K), then click a scene or button and press a key. Keys can use Ctrl, Shift and Alt.
+**Mappings → Map Keyboard** (Ctrl+Shift+K), then click a scene or button and press a key. Keys can use Ctrl, Shift, and Alt.
 
 Press **?** to see this show's keys listed under the built-in shortcuts. Key mappings are saved with the show.
 
@@ -23,17 +23,17 @@ Press **?** to see this show's keys listed under the built-in shortcuts. Key map
 
 Plug in a MIDI controller. It appears by itself in **Edit → Settings → MIDI / Audio / BPM**.
 
-- **Map MIDI** (Ctrl+Shift+M): click something, then press a pad or move a control. Notes, control changes and program changes all work.
+- **Map MIDI** (Ctrl+Shift+M): click something, then press a pad or move a control. Notes, control changes, and program changes all work.
 - **Button action…** and **Fader / knob…** set what a control does when you map it to something other than a scene.
 - Faders and knobs can be **Absolute** (the control's position is the value) or **Relative** (endless encoders that step the value up and down).
-- **Learn for any device**: off, a mapping answers only the device it was learned from. On, the same message from any device works.
-- **Feedback**: pad lights, lit buttons and motor faders follow the console. **Launchpads** light their pads in the color of what they control.
+- **Learn for any device**: when it's off, a mapping answers only the device it was learned from. When it's on, the same message from any device works.
+- **Feedback**: pad lights, lit buttons, and motor faders follow the console. **Launchpads** light their pads in the color of what they control.
 - **Templates** set up popular controllers in one step.
 - A MIDI mapping made by clicking a control **on a Touch page** works only while that page is shown. The Map MIDI list sets each mapping's page.
 
 ### Scene banks on pads
 
-- Map **Scene bank → a bank**, **Next bank** or **Previous bank** to keys or pads.
+- Map **Scene bank → a bank**, **Next bank**, or **Previous bank** to keys or pads.
 - **Place in the bank shown** plays the scene in that place of whichever bank is up, so the pads follow the bank.
 - On a Launchpad, **Pads follow the bank** (Settings → MIDI / Audio / BPM) maps all the pads at once, in order.
 
@@ -45,14 +45,14 @@ MIDI clock can set the show tempo, and MTC can drive a timeline. See [Tempo](07-
 
 ## Touch pages
 
-The **Touch** workspace holds pages of big buttons and faders for a touchscreen: scenes, presets, the mixer, the masters, cue list GO buttons, the A/B crossfader, tempo and FX controls.
+The **Touch** workspace holds pages of big buttons and faders for a touchscreen: scenes, presets, the mixer, the masters, cue list GO buttons, the A/B crossfader, and tempo and FX controls.
 
 1. Go to **Touch** and press **Create a page**.
 2. Add controls:
    - **Alt+click** a scene tile in Control to add it to the current page, or
-   - **Mappings → Map Touch** (Ctrl+Shift+T), then click scene tiles, presets, transport and mixer buttons, BO or Panic. Click a mixer strip to add its level fader, or
+   - **Mappings → Map Touch** (Ctrl+Shift+T), then click scene tiles, presets, transport and mixer buttons, BO, or Panic. Click a mixer strip to add its level fader, or
    - **Arrange** the page: click an empty cell to add a control, drag to move, and drag the corner to resize.
-3. Add, rename, reorder and delete pages from the page bar.
+3. Add, rename, reorder, and delete pages from the page bar.
 
 Touch pages are saved with the show.
 
@@ -76,7 +76,7 @@ Phones and tablets on the same network can open your Touch pages in their browse
 
 ## OSC
 
-Helon understands OSC from TouchOSC, Bitfocus Companion (Stream Deck), Open Stage Control, QLab and scripts.
+Helon understands OSC from TouchOSC, Bitfocus Companion (Stream Deck), Open Stage Control, QLab, and scripts.
 
 1. **Edit → Settings → OSC**: turn on **OSC input**. Helon listens on UDP port **7000** by default.
 2. Use the **built-in commands**, like `/lc/gm 0.5` or `/lc/scene/3`, with no mapping. They are all listed in the [OSC command reference](17-osc-reference.md).
@@ -87,7 +87,7 @@ Helon understands OSC from TouchOSC, Bitfocus Companion (Stream Deck), Open Stag
 
 ## DMX input
 
-An old lighting desk, a fader wing or another console can drive Helon over DMX.
+An old lighting desk, a fader wing, or another console can drive Helon over DMX.
 
 - Turn on **DMX input** (Art-Net or sACN) in **Edit → Settings → Devices**, and pick the input universe. A USB interface with DMX in also works.
 - **Map DMX** (Ctrl+Shift+D): click a control, then move a channel on the input desk. A channel must move by a clear amount to be learned.
@@ -96,14 +96,14 @@ An old lighting desk, a fader wing or another console can drive Helon over DMX.
 
 ## Audio levels
 
-**Mappings → Audio Levels…** lets the music move a level. The **bass**, **mids** or **highs** of the audio input can drive:
+**Mappings → Audio Levels…** lets the music move a level. The **bass**, **mids**, or **highs** of the audio input can drive:
 
 - a group's mixer level,
 - the Grand Master,
 - a scene's level,
 - FX rate or size.
 
-Each row has a **quiet** and a **loud** value, a **sensitivity** (higher: smaller changes in the music move the level further) and a **release** (how long the level takes to fall back after a hit). Turned off or removed, the level goes back to its loud value.
+Each row has a **quiet** and a **loud** value, a **sensitivity** (higher: smaller changes in the music move the level further), and a **release** (how long the level takes to fall back after a hit). Turned off or removed, the level goes back to its loud value.
 
 The audio input is set in **Settings → MIDI / Audio / BPM**.
 

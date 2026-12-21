@@ -1,8 +1,8 @@
-# 14. Shows, files and safety
+# 14. Shows, files, and safety
 
 ## Show files
 
-A show is **one `.lshow` file**. It holds the patch, the groups and layouts, presets, scenes, banks, effects, Touch pages, mappings, the stage and the timelines. It also carries a copy of every fixture profile the show uses, so it opens on another computer with nothing missing.
+A show is **one `.lshow` file**. It holds the patch, the groups and layouts, presets, scenes, banks, effects, Touch pages, mappings, the stage, and the timelines. It also carries a copy of every fixture profile the show uses, so it opens on another computer with nothing missing.
 
 | Action | Menu | Keys |
 |---|---|---|
@@ -21,7 +21,7 @@ Double-clicking a `.lshow` file opens it in Helon. When you open a show while th
 
 ## Linked files
 
-**Songs**, **video files** and **3D models** are **linked by path, not copied** into the show, because they can be large.
+**Songs**, **video files**, and **3D models** are **linked by path, not copied** into the show, because they can be large.
 
 - **Keep them next to the show file**, or in a folder beside it. Helon saves their paths relative to the show, so you can move or copy the whole folder to another computer.
 - If one moves, **Relink…** where it is used finds it again.
@@ -44,7 +44,7 @@ Every time you save over a show, the version already on disk is first copied to 
 
 ### Lock
 
-**Edit → Lock** (Ctrl+L) stops edits during a show: no moving fixtures, recording, deleting or changing groups. Scenes still play, and every controller still works. **Ctrl+L** again unlocks. There is no PIN.
+**Edit → Lock** (Ctrl+L) stops edits during a show: no moving fixtures, recording, deleting, or changing groups. Scenes still play, and every controller still works. **Ctrl+L** again unlocks. There is no PIN.
 
 ### The engine keeps running
 
@@ -54,8 +54,8 @@ Output runs in its own engine process. If a window crashes, it reloads, and the 
 
 If the engine, a window or the app hits an error, Helon asks whether to **save a crash report**.
 
-- Reports **stay on this computer**. They hold the error, where it happened and the app version, with no show, patch or personal files.
-- **Help → Crash reports** lists them to **copy**, **email** or delete. Nothing is sent unless you send it yourself.
+- Reports **stay on this computer**. They hold the error, where it happened, and the app version, with no show, patch, or personal files.
+- **Help → Crash reports** lists them to **copy**, **email**, or delete. Nothing is sent unless you send it yourself.
 - **Settings → General → Crash reports** can save them without asking, or never.
 
 ## Where Helon keeps things
