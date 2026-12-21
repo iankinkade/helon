@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in Helon doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for taking the time to report this. The more detail, the faster it gets fixed.
+  - type: input
+    id: version
+    attributes:
+      label: Helon version
+      description: Help → About shows it.
+      placeholder: "1.2.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the demo show
+        2. Click ...
+        3. ...
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Windows version, output (Art-Net / sACN / USB interface and model), controllers, number of universes.
+  - type: textarea
+    id: crash
+    attributes:
+      label: Crash report
+      description: If Helon crashed, paste the report from Help → Crash reports → Copy. It holds only the error and app version.
+      render: text
