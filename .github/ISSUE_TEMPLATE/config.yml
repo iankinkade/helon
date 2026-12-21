@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://github.com/iankinkade/helon/blob/main/guide/README.md
+    about: How to use Helon, from the first patch to cue lists and timecode.
+  - name: Troubleshooting and FAQ
+    url: https://github.com/iankinkade/helon/blob/main/guide/18-troubleshooting.md
+    about: Lights not responding, firewall, USB interfaces, updates.
