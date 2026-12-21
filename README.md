@@ -2,9 +2,9 @@
 
 # Helon
 
-**A live lighting console for Windows: DMX over Art-Net, sACN and USB.**
+**A live lighting console for Windows: DMX over Art-Net, sACN, and USB.**
 
-Patch your rig, build looks and effects, and run the show from the keyboard, a MIDI controller, a touchscreen or your phone.
+Patch your rig, build looks and effects, and run the show from the keyboard, a MIDI controller, a touchscreen, or your phone.
 
 [![Latest release](https://img.shields.io/github/v/release/iankinkade/helon?label=download&style=for-the-badge&color=f08c2e)](https://github.com/iankinkade/helon/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge)](#system-requirements)
@@ -47,7 +47,7 @@ Drag fixtures onto the universe grid. Import **GDTF** and **Open Fixture Library
 <td valign="top">
 
 ### Program fast
-Pick fixtures on a 2D layout of your stage, then set intensity, color, position, gobo and beam. **Fan** values across a selection, or draw a curve on the **Shape** page and let Helon spread it.
+Pick fixtures on a 2D layout of your stage, then set intensity, color, position, gobo, and beam. **Fan** values across a selection, or draw a curve on the **Shape** page and let Helon spread it.
 
 </td>
 </tr>
@@ -55,7 +55,7 @@ Pick fixtures on a 2D layout of your stage, then set intensity, color, position,
 <td valign="top">
 
 ### Effects that follow the beat
-Color, chaser, move, value and curve effects spread across groups using their stage positions. Pixel effects (gradients, plasma, fire, text, an audio spectrum) and **video** play across matrices and strips. Tempo comes from tap, audio or MIDI clock.
+Color, chaser, move, value, and curve effects spread across groups using their stage positions. Pixel effects (gradients, plasma, fire, text, an audio spectrum) and **video** play across matrices and strips. Tempo comes from tap, audio, or MIDI clock.
 
 </td>
 <td valign="top">
@@ -73,7 +73,7 @@ Color, chaser, move, value and curve effects spread across groups using their st
 <td valign="top">
 
 ### Busk it or program it
-Play scenes from a bank, with priorities, fades, solo groups and an **Autopilot**. Blend any two scenes on the **A/B crossfader**. Lay scenes out on a **timeline** to a song, chase **MIDI or LTC timecode**, or run a theater-style **cue list** with tracking.
+Play scenes from a bank, with priorities, fades, solo groups, and an **Autopilot**. Blend any two scenes on the **A/B crossfader**. Lay scenes out on a **timeline** to a song, chase **MIDI or LTC timecode**, or run a theater-style **cue list** with tracking.
 
 </td>
 </tr>
@@ -98,14 +98,14 @@ The visualizer draws your stage in **2D** or **3D**: trusses, beams, gobos, haze
 - **Control from anything:** keyboard shortcuts you map yourself, MIDI controllers (Launchpad pads light up to match what they play), OSC (TouchOSC, Companion / Stream Deck, QLab), DMX input, Touch pages on a touchscreen, and a phone or tablet remote in the browser.
 - **Built for live use:** a drift-corrected 40 Hz output loop, recovery copies of your show, backups on every save, a lock for show time, a Panic button, and an alert the moment output fails.
 - **Clock triggers:** start scenes at a time of day, or at sunrise and sunset.
-- **Languages:** English, French, German and Spanish.
+- **Languages:** English, French, German, and Spanish.
 
 ## Learn it
 
 The **[user guide](guide/README.md)** covers everything, from the first patch to cue lists and timecode. Good places to start:
 
-- [Getting started](guide/01-getting-started.md): install, the demo show and a tour of the window
-- [Connecting to your lights](guide/03-output-and-hardware.md): Art-Net, sACN and USB interfaces
+- [Getting started](guide/01-getting-started.md): install, the demo show, and a tour of the window
+- [Connecting to your lights](guide/03-output-and-hardware.md): Art-Net, sACN, and USB interfaces
 - [Your first show in 15 minutes](guide/02-first-show.md): patch, program, play
 - [Keyboard shortcuts](guide/16-keyboard-shortcuts.md) and the [OSC command reference](guide/17-osc-reference.md)
 

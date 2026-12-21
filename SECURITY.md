@@ -30,5 +30,5 @@ The built-in updater checks every download against the SHA-512 hash published wi
 
 ## Running Helon safely
 
-- The **phone remote**, **OSC** and **DMX input** listen on the network. Keep them on a network only your crew uses, set an access code for the remote, and fill in **Accept from** for OSC and DMX input.
-- Show files from other people can link songs, videos and models by path. Helon only opens files on network shares you have chosen yourself.
+- The **phone remote**, **OSC**, and **DMX input** listen on the network. Keep them on a network only your crew uses, set an access code for the remote, and fill in **Accept from** for OSC and DMX input.
+- Show files from other people can link songs, videos, and models by path. Helon only opens files on network shares you have chosen yourself.

@@ -18,7 +18,7 @@ A **Super Scene** is a timeline. It places scenes as **blocks** on **tracks**, i
 - The **transport**: to the start, play / pause, stop. The playhead shows **minutes:seconds**, or **bar.beat**.
 - **Time / Beats**: times in seconds, or in bars and beats of the show tempo. Switching converts every time at the current tempo.
 - **Length**: how long the timeline runs. Empty means up to the end of the last block.
-- At the end: **Loop** (start over), **Hold** (stay on the last moment) or **Release** (release the Super scene with its fade out).
+- At the end: **Loop** (start over), **Hold** (stay on the last moment), or **Release** (release the Super scene with its fade out).
 - **Timecode**: follow timecode (see below).
 - **Snap** to the grid. Hold **Alt** while dragging to place freely.
 - Zoom with **–** and **+**, or **Ctrl + mouse wheel**.
@@ -32,7 +32,7 @@ Each track has **M** (mute), **A** (show the automation lanes), move up and down
 
 - **Drag a scene's grip** from the bank onto a track, or right-click a track → **Add scene**.
 - **Drag** a block to move it, including to another track. **Drag its right edge** to set its length.
-- Select a block to edit it in the inspector: **Start**, **Length**, **Fade in**, **Fade out**, **Level (%)**, **Speed** (plays the scene this many times as fast, on top of its own speed) and **Phase (°)**.
+- Select a block to edit it in the inspector: **Start**, **Length**, **Fade in**, **Fade out**, **Level (%)**, **Speed** (plays the scene this many times as fast, on top of its own speed), and **Phase (°)**.
 - A block is **linked** to its scene. Editing the scene changes every block that plays it.
 - **Delete** removes a block. **Duplicate after** puts a copy right after it.
 
@@ -46,7 +46,7 @@ Click or drag in the ruler to move the playhead. **Play from here** starts from 
 
 ## Audio tracks
 
-**+ Audio** adds a song (**WAV**, **MP3** or **FLAC**). It plays with the timeline, and **while a song plays, it leads the playhead**: the timeline follows the song, not the other way round. That keeps lights and music locked together.
+**+ Audio** adds a song (**WAV**, **MP3**, or **FLAC**). It plays with the timeline, and **while a song plays, it leads the playhead**: the timeline follows the song, not the other way around. That keeps lights and music locked together.
 
 - The song's waveform shows on its track, so you can place blocks on the hits.
 - Drag the song to move where it starts. Set its **Volume (%)** and **mute** it. A muted song does not lead the timeline.

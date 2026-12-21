@@ -2,7 +2,7 @@
 
 
 **API version 1.** Commands Helon understands over OSC with no mapping, for TouchOSC, Bitfocus Companion (Stream
-Deck), Open Stage Control, QLab, scripts and other consoles. The addresses below stay the same within a version: a
+Deck), Open Stage Control, QLab, scripts, and other consoles. The addresses below stay the same within a version: a
 change that would break an existing button gets a new version, and this page says what changed.
 
 For anything not listed here, use **Mappings → Map OSC**: pick a target in the console, then send any address from
@@ -19,7 +19,7 @@ The console window must be open: it runs the commands.
 **Security.** OSC has no password. Anyone who can reach the port can play the show, so:
 
 - Fill in **Accept from** with your controllers' addresses or a range (`192.168.1.20, 10.0.0.0/24`). Other senders are ignored.
-- Set **Listen on** to the show network's card, so OSC is not heard on venue or guest wifi.
+- Set **Listen on** to the show network's card, so OSC is not heard on venue or guest Wi-Fi.
 - UDP senders can fake their address, so still keep OSC on a show network you trust.
 - More than 1000 messages a second are dropped.
 
@@ -32,7 +32,7 @@ The console window must be open: it runs the commands.
 | `0` (or any number < 0.5, or `F`) | release | moves to 0 |
 | a number 0..1 | press (≥ 0.5) or release | moves there (values outside 0..1 are clamped) |
 
-Integers, floats, doubles and booleans all count as numbers. Only the first number in a message is used.
+Integers, floats, doubles, and booleans all count as numbers. Only the first number in a message is used.
 
 A button sent as `1` stays held until `0` arrives. This matters for hold-style commands (`blackout`, scenes set to
 Flash): set your controller to send 1 on press and 0 on release, the default for most of them.
@@ -68,7 +68,7 @@ spaces or slashes needs URL encoding: `Big Look` → `Big%20Look`.
 | `/lc/beatgo` | button | Beat GO: the next step of every playing scene driven by Beat GO. |
 | `/lc/stopall` | button | Stop every playing scene. |
 
-`go`, `back` and `pause` act on the scene selected in the scene bank. With none selected the console shows a warning
+`go`, `back`, and `pause` act on the scene selected in the scene bank. With none selected, the console shows a warning
 and nothing happens.
 
 ### Cue lists
@@ -118,7 +118,7 @@ strip.
 - **Mappings come first.** If Map OSC linked an address to something, that mapping runs and the built-in command for
   the same address does not.
 - **Unknown addresses do nothing.** A scene number or name that doesn't exist is ignored; the Watcher shows the
-  message with nothing ran.
+  message and that nothing ran.
 - **Bundles work.** Every message in a bundle runs, nested bundles too. Time tags are ignored: messages run when they
   arrive.
 
@@ -126,7 +126,7 @@ strip.
 
 Built-in commands send nothing back. To light buttons and move motor faders on your controller, use Map OSC: each
 mapping can send feedback to **Settings → OSC → OSC output** (default: broadcast, port 7001). Buttons get `1` / `0`
-for lit / unlit, faders get their position 0..1, each sent when it changes.
+for lit / unlit, and faders get their position 0..1. Each is sent when it changes.
 
 ## Changes
 

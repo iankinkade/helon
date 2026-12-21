@@ -6,7 +6,7 @@ Effects change values over time: a rainbow across the pars, a circle on the head
 
 ## Two ways to run an effect
 
-1. **As its own scene.** Select fixtures in the order the effect should travel, then press **Color FX**, **Chaser FX**, **Move FX**, **Value FX** or **Curve FX** in the bank's **New scene** column. The scene starts at once, and you tune it in the settings bar under the bank.
+1. **As its own scene.** Select fixtures in the order the effect should travel, then press **Color FX**, **Chaser FX**, **Move FX**, **Value FX**, or **Curve FX** in the bank's **New scene** column. The scene starts at once, and you tune it in the settings bar under the bank.
 2. **In an FX rack.** Every scene, and the programmer, has an **FX rack**: a list of effects that run on top of its look. Open the **FX** tab on the right. Pick the rack with **Scene: *name*** or **Programmer**, select fixtures, and press **+ Add FX**.
 
 Effects in a rack apply **top to bottom**. A later effect is applied on top of an earlier one.
@@ -29,20 +29,20 @@ Effects in a rack apply **top to bottom**. A later effect is applied on top of a
 - **Phase°**: where in the cycle the effect starts.
 - **Size %**: how far the effect swings. It is also scaled by the scene's **Size** and the **FX Size** master.
 - **Spread %**: **0** puts every fixture together. **100** spreads them evenly over one cycle, so a chase runs across the fixtures.
-- **Order**: the order the effect travels across the fixtures: **pick order**, **left to right**, **top to bottom** or **radial** (from the middle of the layout out).
-- **Direction**: **Forward**, **Reverse**, **Bounce** or **Centre out**.
+- **Order**: the order the effect travels across the fixtures: **pick order**, **left to right**, **top to bottom**, or **radial** (from the middle of the layout out).
+- **Direction**: **Forward**, **Reverse**, **Bounce**, or **Center out**.
 - **Mode**: how the effect combines with what is under it:
   - **Replace**: the effect sets the value.
   - **Around the look**: it swings around the scene's own value, like a circle around where the heads point.
   - **Scale the look**: it multiplies the value, like a chase that dims a look already up.
 - **Fixtures**: **Use selection** replaces them with the selected fixtures, **Add selection** adds them to the end of the order, and **Select them** selects them on the layout.
-- **On / off** switch, **Duplicate** and **Remove**.
+- **On / off** switch, **Duplicate**, and **Remove**.
 
 ### Color FX
 
 - **Colors**: the palette, in order. **Add a color** adds one, and each color has a **length** that sets how long it lasts compared with the others.
 - **Blend %**: **0** snaps from color to color, and **100** fades all the way from one to the next. In between, each color holds, then fades.
-- **Chasers** (Chase shape): how many chasers run round at once, evenly spaced.
+- **Chasers** (Chase shape): how many chasers run around at once, evenly spaced.
 
 ### Chaser FX and Value FX
 
@@ -52,11 +52,11 @@ Effects in a rack apply **top to bottom**. A later effect is applied on top of a
 
 ### Move FX
 
-- **Width %**, **Tilt %** and **Aspect**: the size and shape of the movement. An aspect of 2 is twice as wide as it is tall.
-- **Centre**: the middle of the movement.
+- **Width %**, **Tilt %**, and **Aspect**: the size and shape of the movement. An aspect of 2 is twice as wide as it is tall.
+- **Center**: the middle of the movement.
 - **Mirror**: mirrors the path left to right.
 - **Spiral**: turns per cycle, out from the center and back in.
-- **Drawn path**: drag a shape in one stroke, and the beam follows it from the dot and loops back. Left and right are pan, up and down are tilt.
+- **Drawn path**: drag a shape in one stroke, and the beam follows it from the dot and loops back. Left and right are pan, and up and down are tilt.
 
 #### Moving between points
 
@@ -69,7 +69,7 @@ Effects in a rack apply **top to bottom**. A later effect is applied on top of a
 
 Then set:
 
-- **Travel**: how the heads get from one point to the next. **Straight**, **Circle** (two points are the ends of a circle), **Swing arc**, **Box** (two points are opposite corners), **Smooth curve** or **Jump**.
+- **Travel**: how the heads get from one point to the next. **Straight**, **Circle** (two points are the ends of a circle), **Swing arc**, **Box** (two points are opposite corners), **Smooth curve**, or **Jump**.
 - **Hold beats**: how long the heads wait at each point. The moves keep their speed, so the cycle gets longer.
 - **Ease**: slow down into and out of each point.
 
@@ -83,7 +83,7 @@ Draw your own curve over one cycle. Click to add points and drag them. It drives
 
 - **FX** (FX Rate) in the top bar: 100% follows the BPM. Left slows every effect to a stop, and right goes up to 4×.
 - **FRZ** (FX Freeze): holds every effect where it is until pressed again.
-- A scene's **Speed**, **Phase** and **Size** knobs scale all of its effects.
+- A scene's **Speed**, **Phase**, and **Size** knobs scale all of its effects.
 
 ## FX racks as files
 

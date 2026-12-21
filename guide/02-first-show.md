@@ -45,7 +45,7 @@ Clicking a group tab shows that group's own layout. Drag the tiles so they match
 Go to **Control**.
 
 1. Select the fixtures on the layout.
-2. In the programmer on the right, the pages are **Dimmer**, **Color**, **Position**, **Gobo**, **Beam**, **Focus**, **Other**, **Fader** and **Shape**. A page is grayed out when the selected fixtures don't have it.
+2. In the programmer on the right, the pages are **Dimmer**, **Color**, **Position**, **Gobo**, **Beam**, **Focus**, **Other**, **Fader**, and **Shape**. A page is grayed out when the selected fixtures don't have it.
 3. On **Dimmer**, raise the intensity. On **Color**, click a swatch or the color wheel.
 
 ![The programmer's Color page](../docs/images/programmer-color.png)
@@ -70,7 +70,7 @@ Effects follow the BPM. Press **TAP** a few times on the beat to set it.
 
 ## 8. Save
 
-**••• → File → Save** (Ctrl+S). Pick a folder and a name. A show is a single `.lshow` file. Helon also keeps a recovery copy while you work, and a backup of the previous version each time you save. See [Shows, files and safety](14-shows-and-files.md).
+**••• → File → Save** (Ctrl+S). Pick a folder and a name. A show is a single `.lshow` file. Helon also keeps a recovery copy while you work, and a backup of the previous version each time you save. See [Shows, files, and safety](14-shows-and-files.md).
 
 ## Where to go next
 

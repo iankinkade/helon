@@ -73,8 +73,8 @@ Chain follows to build a sequence that runs on its own after one GO.
 
 ## Controlling a cue list from outside
 
-- In any **Mappings** mode, click **GO**, **Back** or **Pause** in the cue list editor, then press the key, pad or button. That control then runs **that** cue list, whatever is selected in the bank. The bank's own transport buttons act on the scene selected in the bank instead.
-- In the action menus (**Choose action…** in Map Keyboard, **Button action…** in Map MIDI, OSC or DMX, and a Touch button's action), **Cue list** lists each cue list with GO, Back and Pause. A mapped GO lights while its cue list plays.
-- OSC controllers can use `/lc/cue/<n or name>/go`, `/back`, `/pause`, `/release` and `/goto <cue number>` with no mapping. See the [OSC command reference](17-osc-reference.md).
+- In any **Mappings** mode, click **GO**, **Back**, or **Pause** in the cue list editor, then press the key, pad, or button. That control then runs **that** cue list, whatever is selected in the bank. The bank's own transport buttons act on the scene selected in the bank instead.
+- In the action menus (**Choose action…** in Map Keyboard, **Button action…** in Map MIDI, OSC, or DMX, and a Touch button's action), **Cue list** lists each cue list with GO, Back, and Pause. A mapped GO lights while its cue list plays.
+- OSC controllers can use `/lc/cue/<n or name>/go`, `/back`, `/pause`, `/release`, and `/goto <cue number>` with no mapping. See the [OSC command reference](17-osc-reference.md).
 
 Next: [Controllers and remotes →](12-controllers-and-remotes.md)
