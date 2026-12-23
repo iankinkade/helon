@@ -2,33 +2,41 @@
 
 The **programmer** is where you build a look: select fixtures, set their values, then record them into a scene or a preset. It sits on the right of the **Control** workspace, under the **Programmer** tab.
 
+To make the side panel wider or narrower, drag the handle between the layout and the panel. The arrow keys nudge it, and a double-click resets it.
+
 ![The programmer with the Color page open](../docs/images/programmer-color.png)
 
 ## LIVE and EDIT
 
 The two buttons at the top left of the panel set what the programmer works on:
 
-- **LIVE**: the programmer plays **on top of everything**. Whatever you set wins over every scene, so you can grab a light during a show. Record turns it into a new scene.
-- **EDIT**: the programmer *is* the scene you are editing, and every change saves into that scene at once. Select a scene and press **Ctrl+E** (or right-click it → **Edit**) to start. **EDIT *scene name*** shows which scene it is.
+- **LIVE**: the programmer plays **on top of everything**. Whatever you set wins over every scene, so you can grab a light during a show. **Save…** turns it into a new scene.
+- **EDIT**: the programmer *is* the scene you are editing, and every change saves into that scene at once. Select a scene and press **Ctrl+E** (or right-click it → **Edit**) to start. The **Programmer** tab shows an **EDIT** tag, and an **Editing: *scene name*** line under the tabs shows the scene's full name.
 
-**Ctrl+B** (or right-click → **Edit Blind**) edits a scene **blind**: you change it without changing the stage, so you can fix a look while another one is up.
+**Ctrl+B** (or right-click → **Edit Blind**) edits a scene **blind**: you change it without changing the stage, so you can fix a look while another one is up. The tab shows a **BLIND** tag.
 
 ## Selecting fixtures
 
-Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-layout) or on the patch grid. Double-click a group tab to select it in group order. **The order you select in matters**: fans, Shape curves, and effects follow it.
+Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-layout) or on the patch grid. Double-click a group tab to select it in group order, or use **Select all N** at the end of the groups bar. **The order you select in matters**: fans, Shape curves, and effects follow it.
 
 ## The toolbar
 
 | Button | What it does |
 |---|---|
+| **Save…** | Saves the programmer as a **new scene**. It asks for a name (already filled in, so Enter saves). It never replaces a scene. |
+| **Save… ▾** → **Update "*name*"** | Saves the programmer into the selected scene, replacing its current step. |
+| **Save… ▾** → **Snapshot** | Records **everything on stage now**, from scenes and the programmer, as a new scene. |
 | **Clear all** | Releases every programmer value. In EDIT, it empties the scene being edited (Undo brings it back). |
-| **Clear sel.** | Releases the selected fixtures' values. |
-| **Reset all** | Puts every fixture in the programmer back to its default values. |
-| **Reset sel.** | Puts the selected fixtures back to their defaults. |
-| **Save into scene** | Saves the programmer into the selected scene, replacing its current step. |
-| **Snapshot** | Records **everything on stage now**, from scenes and the programmer, as a new scene. |
+| **Clear all ▾** → **Clear selected** | Releases the selected fixtures' values. |
+| **Clear all ▾** → **Reset all** / **Reset selected** | Puts the fixtures back to their default values, instead of letting go of them. |
 | **Highlight** | Shows the selected fixtures in open white at full, so you can find them. |
 | **Blind** | Edits without changing the stage. |
+
+With Simple controls, **Highlight**, **Blind**, and **Fan** are in the **Tools ▾** menu.
+
+After a save, the message offers **Let the scene take over**: the scene starts and the programmer lets go. Otherwise the programmer keeps holding the lights. In EDIT, Save is off: every change is already saved.
+
+The **Programmer: N fixtures** button in the status bar shows how many lights the programmer holds. Click it to save them as a scene or release them. **Undo** (Ctrl+Z) also takes back programmer changes (the last 50).
 
 ### Fan
 
@@ -41,43 +49,54 @@ Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-lay
 
 ## Attribute pages
 
-The pages down the left are **Dimmer**, **Color**, **Position**, **Gobo**, **Beam**, **Focus**, **Other**, **Fader**, and **Shape**. A page is gray when no selected fixture has that kind of channel.
+The pages down the left are **Dimmer**, **Color**, **Position**, **Gobo**, **Beam**, **Focus**, **Other**, **Fader**, and **Shape**. A page is gray when no selected fixture has that kind of channel. With Simple controls, those pages move into **More ▾**. A dot on a page means it holds programmer values.
 
-### Faders
+Each page shows a **strip** for each channel, in a column for each fixture type. When the panel is wide enough, the page's own tool (the dimmer buttons, the color picker, or the pan/tilt pad) sits beside the strips. Otherwise the strips wrap below it.
 
-- Drag a fader. Hold **Shift** for fine steps, or use the mouse wheel.
+### Strips
+
+- Drag a fader. Hold **Shift** for fine steps, or use the mouse wheel. The small knob under it moves in single steps.
 - Click the number to type a value: a raw value (0–255, or 0–65535 for 16-bit channels) or a percentage like `50%`.
-- **Double-click** releases the value, so the channel goes back to what the scenes under it say.
-- A channel the programmer holds is **recorded**. Click its marker to release it, so it is left out of the scene you record. An unrecorded channel shows the current value, and you can click it to take it at that value.
+- **OFF** sets the channel to zero.
+- **Double-click** the fader to release the value, so the channel goes back to what the scenes under it say.
+- The dot at the top shows a **recorded** channel, one the programmer holds. Click it to release the channel, so it is left out of the scene you record. On an unrecorded channel, click the dot to take it at its current value.
+- A channel with set values (gobos, shutter, prism, iris, a color wheel) has its **buttons** in its strip: the gobo picture or wheel color from the fixture profile, or an icon when the profile has none. Point at a button to see its name. The button the channel is on now is lit.
+- **▶** at the bottom runs an effect on that channel: a sine wave, a swing around the position for pan and tilt, or a step through the slots for a wheel. Press it again to stop. Right-click it to edit the effect in the **FX** tab. See [Effects](08-effects.md).
 
 ### Dimmer
 
-Intensity, plus **OFF** to set it to zero. On fixtures with no dimmer channel, Intensity is a **virtual dimmer** that scales their colors.
+**Full**, **75%**, **50%**, **25%**, and **Zero** buttons, plus the Intensity strip. On fixtures with no dimmer channel, Intensity is a **virtual dimmer** that scales their colors.
+
+On a light with a dimmer channel, the first color you give it also raises the dimmer to full, if nothing else has set it. **Settings → Project → Color turns the light on** switches this off.
 
 ### Color
 
-- The **color wheel**, plus **hue**, **saturation**, and **white**.
-- **Swatches**: white, warm white, red, orange, amber, yellow, green, cyan, light blue, blue, lavender, magenta, and more.
+- The **color picker** is a square: hue goes across and saturation goes up. Drag in it, or use the **Saturation** slider on its left and the **Hue** slider under it.
+- **Swatches**: white, warm white, red, orange, amber, yellow, lime, green, cyan, light blue, blue, lavender, magenta, and pink.
+- **White**: a color temperature slider. Warm and cool white fixtures crossfade their whites. Other fixtures take the color of white light at that temperature.
+- **Auto white** (on fixtures with a white channel): derives the white channel from the color (the part red, green, and blue have in common).
+- **Gels**: press it, then type a number or a name, like `201` or `steel blue`, to pick a color from a gel range. Screen colors are approximate.
 - **Favorites**: **+** adds the current color. They are saved with the show. Right-click a favorite to remove it.
-- **Gels**: type a number or a name, like `201` or `steel blue`, to pick a color from a gel range. Screen colors are approximate.
-- **Color temperature**: warm and cool white fixtures crossfade their whites. Other fixtures take the color of white light at that temperature.
-- **Auto white**: derives the white channel from the color (the part red, green and blue have in common).
 
-Helon mixes one target color into each fixture's own color system: RGB, RGBW, RGBA(W), CMY, cool/warm white, or a **color wheel** (the closest slot).
+Helon mixes one target color into each fixture's own color system: RGB, RGBW, RGBA(W), CMY, cool/warm white, or a **color wheel** (the closest slot). With Fan on, the hue spreads across the selection.
 
 ### Position
 
-- The **position pad**: drag to move pan and tilt, or use the arrow keys. Hold **Shift** for fine moves.
-- **Center** puts the heads in the middle. **Flip pan** and **Flip tilt** reach the same point from the other side.
+- The **pan/tilt pad**: drag to move pan and tilt, or use the arrow keys. Hold **Shift** for fine moves.
+- The **Pan** slider under the pad and the **Tilt** slider on its left move one axis at a time. Double-click one to center it.
+- **Center** puts the heads in the middle.
+- **Flip pan** and **Flip tilt** mirror each head's value (it becomes 100% minus the value).
 - Fan **Radial** spreads the beams in a ring around where you drag.
 
 ### Gobo, Beam, Focus, Other
 
-Wheels show their slots with colors and gobo pictures. Click a slot to set it. Beam covers shutter, strobe, iris, zoom, prism, and frost. Focus covers focus. Other holds everything else, including control channels. **Show control / reset / lamp channels** reveals the risky ones, and those ask before they send.
+Gobo holds the gobo wheels, their rotation, and gobo shake. Beam covers shutter, strobe, iris, zoom, prism, and frost. Focus covers focus. Other holds everything else.
+
+Control, reset, and lamp channels are **safety channels**: they have no fader, only their buttons with labels, so you can't send a reset or lamp-off by dragging.
 
 ### Fader
 
-Every channel of the selection as a plain fader, for fixtures whose channels don't fit a page.
+Every channel of the selection as a plain fader, numbered by channel, for fixtures whose channels don't fit a page.
 
 ### Shape
 
@@ -85,12 +104,13 @@ The **Shape** page spreads a look across the selection, from the first fixture t
 
 ![The Shape page](../docs/images/programmer-shape.png)
 
-- **Channel**: pick a channel and drag a curve. Each dot is a fixture. Presets: **Ramp up**, **Ramp down**, **V shape**, **Arch**, **Wave**, **Every other**, **Random**, and **Flat**. **Low** and **High** set the range.
+- **Channel**: pick a channel and drag a curve. Each dot is a fixture. Click empty space to add a point, and right-click a point to remove it. Presets: **Ramp up**, **Ramp down**, **V shape**, **Arch**, **Wave**, **Every other**, **Random**, and **Flat**. **Low %** and **High %** set the range. **Clear points** starts again from a ramp.
 - **Color**: a gradient of two or more colors across the fixtures.
 - **Pan + tilt**: drag a line's two ends and its middle on the pad. The heads spread along it, and pulling the middle off the line makes an arc.
-- **Order** (pick order or layout order) and **Direction** set which fixture is first.
+- **Order** (pick order or a layout order) and **Direction** (**Forward**, **Reverse**, or **Center out**) set which fixture is first.
+- **Apply** writes the shape again, for example after you change the selection.
 
-Each edit goes straight to the programmer, so recording saves it into a scene.
+Each edit goes straight to the programmer, so saving records it into a scene.
 
 ## Presets
 
@@ -98,12 +118,12 @@ A **preset** stores the values of one kind (color, position, beam…) for the se
 
 - **+ Preset** records one from the selected fixtures' programmer values.
 - **Click** a preset to apply it to the selection.
-- **Right-click** to update it from the programmer, rename it, or delete it.
+- **Right-click** for **Apply to selection**, **Add to Touch view**, **Update from programmer** (replace), **Merge from programmer** (add fixtures), **Rename…**, and **Delete…**.
 
 Scenes that use a preset follow it. When you update a preset, every scene using it changes too. Deleting a preset leaves its scenes with its current values.
 
 ## Effects in the programmer
 
-You can run an effect straight from the programmer, for example a circle on the selected heads, without making a scene first. Use the **FX** tab with **Programmer** picked. See [Effects](08-effects.md).
+You can run an effect straight from the programmer, for example a circle on the selected heads, without making a scene first. Press **▶** on a strip, or use the **FX** tab with **Programmer** picked. Saving a scene records the programmer's effects too. See [Effects](08-effects.md).
 
 Next: [Scenes and playback →](07-scenes-and-playback.md)

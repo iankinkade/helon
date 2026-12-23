@@ -4,14 +4,20 @@
 
 Work down this list:
 
-1. **Is output on?** The status bar says **No output** when no protocol is on. Turn on Art-Net or sACN in **Setup → Output**, or give your USB interface a universe in **Settings → Devices**.
-2. **Is something playing?** Check that the Grand Master (**GM**) is up and **BO** (blackout) is off. Press a scene, or raise Intensity in the programmer.
-3. **Right network card?** In **Setup → Output → Network interface**, pick the card that is connected to the lighting network, especially if you also have Wi-Fi.
+1. **Is output on?** The status bar shows a red **⚠ No output** button when nothing is sent to the lights. Click it to open **Setup → Output**, then switch on **Send Art-Net**, **Send sACN**, or **Send over USB** on the card for your box. **Look for my box** on the same page searches the network and USB and says what to check.
+2. **Is something playing?** Check that the **Grand Master** is up and **Blackout** is off. The status bar shows **Blackout on** or **Grand Master at 0%** when they make everything dark: click it to undo. Then press a scene, or raise Intensity in the programmer.
+3. **Right network?** In **Setup → Output → Advanced → Network interface**, pick the network card that is connected to the lighting network, especially if you also have Wi-Fi. See [Helon uses another network](#helon-uses-another-network) below.
 4. **Same subnet?** The computer and the nodes must be on the same subnet. For example, a computer at `192.168.1.20` can't reach a node at `2.0.0.10` unless you add a matching address. Check the node's address on its screen or in its manual.
-5. **Does the node show up?** **Setup → Output → Art-Net nodes** lists the nodes that answered. If yours is missing, check the cable, the subnet, and the firewall (below). As a test, add it by IP address in **Settings → Devices**.
-6. **Universe numbers match?** Helon counts universes from 1. Art-Net counts port addresses from 0, so Helon's universe 1 is Art-Net 0:0:0 by default. Check **Universe 1 = port address** on the Output page and the node's port settings.
-7. **Fixture address and mode match?** The fixture's own menu must show the same start address and the same DMX mode as the patch. Use **Identify** and **Color test** on **Setup → Patch**: a wrong color means the wrong mode or channel order.
+5. **Does the node show up?** The **Art-Net** card says **Connected** with the boxes that answered, and **Advanced → Art-Net nodes** lists them. If yours is missing, check the cable, the subnet, and the firewall (below). As a test, add it by IP address in **Edit → Settings → Devices → Add ▾**. sACN boxes never answer, so they never show up: use **Identify** and watch the lights.
+6. **Universe numbers match?** Helon counts universes from 1. Art-Net counts port addresses from 0, so Helon's universe 1 is Art-Net 0:0:0 by default. Check **Universe 1 = port address** under **Advanced → Art-Net 4**, and the node's port settings.
+7. **Fixture address and mode match?** The fixture's own menu must show the same start address and the same DMX mode as the patch. **Addresses…** above the patch grid lists them. Use **Identify** and **Color test** on **Setup → Patch**: a wrong color means the wrong mode or channel order.
 8. **Is a fixture parked?** A parked channel holds its value whatever plays.
+
+## Lights stay on, or ignore Blackout
+
+- **Raw levels** in the status bar means some channels have raw levels from the patch grid. They win over fixtures and scenes, and **Blackout** and the **Grand Master** don't change them. Click the button, then **Release all raw levels** (or **Show them** to see which).
+- **Programmer** in the status bar means the programmer holds values for some lights, and scenes can't change them. Click it and choose **Release the programmer**, or save them as a scene.
+- A parked channel also stays where it is.
 
 ## The firewall blocks discovery
 
@@ -19,35 +25,54 @@ When Windows first asks whether Helon may use the network, allow it on **private
 
 Also make sure the lighting network is set to **Private**, not Public, in Windows network settings.
 
+## Helon uses another network
+
+If the network you chose is unplugged or has no address, the Output page says **The network you chose is not there now, so Helon uses another one until it is back**. Plug it back in, or press **Choose the network** to pick another. Helon notices a network that comes back or changes its address within a few seconds. **Rescan** next to **Network interface** looks again at once.
+
 ## Another program uses the Art-Net port
 
-**Setup → Output → Receiving (6454)** shows **No** when another program holds Art-Net's port, such as another console or a node configuration tool. Close it and restart Helon. Helon still sends Art-Net, but it can't see node replies or RDM.
+The **Art-Net** card says **another program uses the Art-Net port**, and **Advanced → Engine → Receiving (6454)** shows **No**. Another console or a node configuration tool is holding the port. Close it and restart Helon. Helon still sends Art-Net, but it can't see which boxes answer, or use RDM.
 
 ## The USB interface isn't found
 
+- Make sure **Send over USB** is on in **Setup → Output**.
 - Unplug and replug it. Helon looks for interfaces every couple of seconds.
-- If its port says **in use by another app**, close the other program or the interface's own utility.
-- For a clone that isn't recognized, add it by its COM port in **Settings → Devices** (Windows **Device Manager → Ports** shows the number).
+- If the USB card says the port **is in use by another program**, close that program or the interface's own utility. Helon keeps trying and picks it up once it is free.
+- For a clone that isn't recognized, add it by its COM port in **Edit → Settings → Devices → Add ▾ → USB DMX interface on a serial port…** (Windows **Device Manager → Ports** shows the number).
 - Install the FTDI driver if Windows doesn't show a COM port for it.
+- Helon works with the Enttec DMX USB Pro and boxes that act like it, not with plain "Open DMX" cables.
 
 ## The red warning square appeared
 
-That is the [output alert](03-output-and-hardware.md#the-output-alert). Click it to see what failed. It clears by itself when the problem is fixed. Switch off devices you no longer use (**Active** in Settings → Devices) so they don't raise it.
+That is the [output alert](03-output-and-hardware.md#the-output-alert). Click it to see what failed. It clears by itself when the problem is fixed. Switch off devices you no longer use (**Active** in **Edit → Settings → Devices**) so they don't raise it.
 
 ## Output stutters
 
-- Check **Setup → Output → Measured** and **Jitter**. The rate should sit at the target, with low jitter.
+- Check **Setup → Output → Advanced → Engine**: **Measured** should sit at the frame rate you set, with low **Jitter**.
 - On Wi-Fi, use **Auto** or **Unicast** transmit mode rather than Broadcast, or better, use a cable.
 - Close heavy programs, and plug the laptop in. Battery saver can slow timers.
 - Lower the frame rate only if old receivers can't keep up.
 
 ## Effects are too fast or slow
 
-Effects follow the **BPM**. Check the tempo, the **FX** rate (double-click for 100%), and the scene's **Speed** knob. If the tempo comes from audio or MIDI clock, check the source in **Settings → MIDI / Audio / BPM**.
+Effects follow the **BPM**. Check the tempo, **FX speed** (double-click it for 100%), and the scene's **Speed**. With Simple controls, FX speed is under **Performance**. If the tempo comes from audio or MIDI clock, check the **BPM source** in **Edit → Settings → MIDI / Audio / BPM**.
 
 ## A song, video, or model is missing
 
 They are linked by path. Use **Relink…** where they are used, and keep them next to the show file from now on. **File → Check for missing files** lists everything missing.
+
+## A file won't import
+
+Helon refuses files that are far bigger than any real file of their kind, or that look damaged, so they can't fill memory or hold up the lights. The message says the file **is too big**, **is too big once unpacked**, or **took too long to read**. This applies to fixture files (GDTF, QLC+, Open Fixture Library), shows, FX racks, and online library downloads. Get a fresh copy of the file from where it came from, or try another fixture file.
+
+## I can't edit anything
+
+- **Locked** in the top bar means the console is locked. Press **Ctrl+L**, or **Edit → Unlock…**. See [Lock](14-shows-and-files.md#lock).
+- Full-screen Touch pages with **Blackout** and **Hold to exit** at the top right is [operator view](12-controllers-and-remotes.md#operator-view). To leave, press and hold **Hold to exit** (or **Esc**) for 2 seconds, or press **Ctrl+L** and choose **Leave**. If Helon opens in operator view every time, untick **Start in operator view when Helon opens on this computer** in **••• → View → Operator view…**, then press **Cancel**.
+
+## The phone remote wants a new code
+
+On some computers Helon can't store the access code safely. Then the remote gets a new code each time Helon starts, and **Edit → Settings → General → Network → Phone and tablet remote** says so. Look up the code there after each start. See [the phone remote](12-controllers-and-remotes.md#the-phone-and-tablet-remote).
 
 ## Windows says "Windows protected your PC"
 
@@ -55,13 +80,14 @@ The installer is not code-signed yet. Click **More info → Run anyway**. Only d
 
 ## Updates
 
-- **No update shows up**: the check needs internet access. **Help → Check for Updates** says if it couldn't reach the server.
+- **Help → Check for Updates…** shows where an update is and any error.
+- **"Could not check for updates: No internet connection"**: the check needs internet access. Connect, then press **Check again**.
 - **"Updates work only in the installed app"**: you are running a development build.
-- An update **never installs during a show**. It installs when you quit, or when you press **Restart and update**.
+- An update **never installs during a show**. It installs when you quit, or when you press **Restart and update** (it saves the show first if it has changes).
 
 ## Helon crashed
 
-Your work is safe: the next launch brings back the recovery copy. Helon offers to save a **crash report**. Please send it with a bug report. **Help → Crash reports → Copy**, then paste it into a [new issue](https://github.com/iankinkade/helon/issues/new/choose).
+Your work is safe: the next launch brings back the recovery copy. After a crash, Helon asks whether to **Save report**. Reports stay on this computer and hold no show or personal files. To send one with a bug report, open **Help → Crash reports…**, press **Copy**, and paste it into a [new issue](https://github.com/iankinkade/helon/issues/new/choose), or press **Email…**.
 
 The logs are in `%APPDATA%\Helon\logs` if you are asked for them.
 

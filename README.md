@@ -18,7 +18,8 @@ Patch your rig, build looks and effects, and run the show from the keyboard, a M
 
 1. Open the **[latest release](https://github.com/iankinkade/helon/releases/latest)** and download `Helon-Setup-<version>.exe`.
 2. Run it. Windows may show "Windows protected your PC" because the installer is not code-signed yet: choose **More info → Run anyway**.
-3. Start Helon. A short welcome guide opens; its last page loads a **demo show** you can play right away.
+3. Start Helon. A one-page welcome guide asks what you will light; pick **Just looking** to open a **demo show** you can play right away.
+4. Patched your own lights? **Make starter show** builds washes, chases, moves, and a Touch page from them in one click.
 
 Helon keeps itself up to date. A new version downloads in the background and installs when you quit, never in the middle of a show.
 
@@ -97,6 +98,8 @@ The visualizer draws your stage in **2D** or **3D**: trusses, beams, gobos, haze
 - **Output:** Art-Net 4 (with ArtSync and RDM), sACN / E1.31 (multicast or unicast, priorities, sync), and Enttec DMX USB Pro interfaces and clones.
 - **Control from anything:** keyboard shortcuts you map yourself, MIDI controllers (Launchpad pads light up to match what they play), OSC (TouchOSC, Companion / Stream Deck, QLab), DMX input, Touch pages on a touchscreen, and a phone or tablet remote in the browser.
 - **Built for live use:** a drift-corrected 40 Hz output loop, recovery copies of your show, backups on every save, a lock for show time, a Panic button, and an alert the moment output fails.
+- **Operator view:** your Touch pages full screen with big buttons and no editing, for a volunteer or bar staff.
+- **Paperwork:** print the patch and cue lists, or save them as spreadsheets.
 - **Clock triggers:** start scenes at a time of day, or at sunrise and sunset.
 - **Languages:** English, French, German, and Spanish.
 
@@ -108,6 +111,7 @@ The **[user guide](guide/README.md)** covers everything, from the first patch to
 - [Connecting to your lights](guide/03-output-and-hardware.md): Art-Net, sACN, and USB interfaces
 - [Your first show in 15 minutes](guide/02-first-show.md): patch, program, play
 - [Keyboard shortcuts](guide/16-keyboard-shortcuts.md) and the [OSC command reference](guide/17-osc-reference.md)
+- [WLED LED strips](guide/19-wled.md), [a backup computer](guide/20-backup-computer.md), and [OBS and Twitch](guide/21-obs-and-twitch.md)
 
 Inside the app, **Help → Manual…** opens a short manual and **?** lists the shortcuts.
 
@@ -123,4 +127,4 @@ Found a bug or missing a feature? [Open an issue](https://github.com/iankinkade/
 
 ---
 
-<sub>This repository holds Helon's installers and user guide. Helon is closed-source software. Copyright © 2026 Ian Kinkade. All rights reserved.</sub>
+<sub>This repository holds Helon's installers and user guide. Helon is free to use under its [terms of use](TERMS.txt), and is closed-source software. Copyright © 2026 Ian Kinkade. All rights reserved.</sub>

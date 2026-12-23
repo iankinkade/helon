@@ -4,18 +4,25 @@
 
 ![The Settings dialog](../docs/images/settings.png)
 
+The settings have five tabs: **General**, **Devices**, **MIDI / Audio / BPM**, **OSC**, and **Project**.
+
 Your output settings stay as they are when you open another show, so opening someone else's show doesn't change where your DMX goes.
+
+While the console is locked, the device, network, OSC, and project settings can't be changed.
 
 ## General
 
 ### Options
 
 - **Language**: English, French, German, or Spanish. The window reloads in the new language, and other open windows follow.
-- **Display ratio**: scales the whole interface, for big or small screens.
-- **Theme**.
+- **Controls**: **Simple** shows the common controls and puts the rest in menus; **Full** shows them all. Only the screen changes: shows, shortcuts, and mappings work the same in both. **View → Simple controls** and **Full controls** switch too.
+- **Display ratio**: scales the whole interface, from 75% to 200%, for big or small screens.
+- **Large controls**: bigger buttons, sliders, tabs, and fields, easier to hit with a finger.
+- **Theme**: Dark, Dark sepia, Light, Sepia, High contrast, or Liquid glass.
 
 ### Scenes
 
+- **New scenes: one look at a time**: new scenes are made Solo, so starting one stops the others. When it's off, scenes stack: red + flashing = red and flashing. Scenes you already made keep how they play.
 - **Split scene tiles: left plays, right selects**. When it's off, a click plays or stops the scene and selects it.
 
 ### Features
@@ -28,18 +35,21 @@ Features that are off by default, to keep the console simple until you need them
 
 ### Touch
 
-- **Lock Edit Mode**: stops Touch pages from being edited.
+- **Lock Edit Mode**: hides the Touch page **Edit** button, so pages can't be rearranged by accident.
 - **Open Touch mode in full screen**: goes full screen while the Touch workspace is shown.
 
 ### Network
 
 - **Remote instance name**: tells consoles apart on the network.
-- **Phone and tablet remote**: on/off, its port, the address to open, and the access code. See [the phone remote](12-controllers-and-remotes.md#the-phone-and-tablet-remote).
+- **Phone and tablet remote**: on/off, its **Port**, the address to open, and the **Access code**. **New code** makes a new random code; every connected phone must type it again. See [the phone remote](12-controllers-and-remotes.md#the-phone-and-tablet-remote).
+- The code is stored sealed with this computer's own key. If the computer can't seal it, the remote gets a new code each time Helon starts, and a note here says so.
 
 ### Startup
 
 - **Load the last show file**. When it's off, the console starts with a new, empty show (output settings are kept). A show with unsaved changes always comes back.
 - **Show the welcome guide** opens the first-run guide again.
+
+To start straight in operator view, open **View → Operator view…** and tick **Start in operator view when Helon opens on this computer**.
 
 ### Crash reports
 
@@ -48,39 +58,48 @@ Features that are off by default, to keep the console simple until you need them
 
 ### Updates
 
-- **Check for updates automatically**. When it's on, a new version downloads in the background and installs when you quit Helon, never during a show. When it's off, use Help → Check for Updates.
+- **Check for updates automatically**. When it's on, a new version downloads in the background and installs when you quit Helon, never during a show.
+- **Check for Updates…** checks now. It is also in the **Help** menu.
 
 ## Devices
 
 Every output and input device:
 
-- **Art-Net nodes**, found by discovery or added by IP address, with their ports and universes. You can also program a node's ports, name, and network settings.
-- **USB DMX interfaces**, with their output universe and DMX input.
-- **sACN** output and input universes.
-- **DMX input** for Map DMX and Map Ports, and which senders it accepts.
-- **Active** switches a device off without forgetting it.
+- **Art-Net nodes**, found by discovery or added with **Add ▾ → Art-Net node by IP address…**, with their ports and universes. You can also program a node's ports, name, and network settings.
+- **USB DMX interfaces**, with their output universe and DMX input. **Look for USB DMX interfaces** finds them by itself; **Add ▾ → USB DMX interface on a serial port…** adds one by hand.
+- **sACN output**: **Open Output settings** goes to its settings.
+- **DMX input** for Map DMX and Map Ports: **Art-Net input**, **sACN input** with its universes, and **Accept from** (which senders are heard).
+- **Active** switches a device off without forgetting it. **Refresh** looks for devices again.
 
 See [Output and hardware](03-output-and-hardware.md).
 
 ## MIDI / Audio / BPM
 
-- **BPM source**: tap, audio beat detection, or MIDI clock.
-- **Audio devices**: the audio input used for beat detection, audio levels, spectrum effects, and LTC. **Click on the beat** sends a click on every beat (higher on every 4th) to the output device, for checking the sync on headphones.
-- **MIDI clock**: which port it comes from, with a monitor of the incoming clock.
-- **Timecode**: MTC from a MIDI port, or LTC on an audio input. See [Timecode](10-timeline-and-timecode.md#timecode).
-- **MIDI devices**: each connected device, whether Helon uses it, feedback (lights and motor faders), templates, and **Pads follow the bank** for Launchpads.
+- **BPM source**: **Tap tempo**, **Audio sync** (beat detection), or **MIDI clock sync**. It is saved with the show. Ableton Link is shown but not built yet.
+- **Audio devices**: the **Input device** used for beat detection, audio levels, spectrum effects, and LTC.
+  - **Input gain** raises a quiet line or microphone. Keep the level out of the red.
+  - **Listen to**: low (kick and bass), mid (snare and vocals), or high (hi-hats).
+  - **Beat sensitivity**, **Tempo range**, and **Input latency (ms)** tune the beat detection. If the lights land after the kick, raise the latency.
+  - **Output device** and **Click on the beat**: a click on every beat (higher on every 4th), for checking the sync on headphones.
+- **MIDI clock**: the **Clock input** it comes from, with a monitor that shows which inputs send clock.
+- **Timecode**: **Timecode input** is Off, MTC from a MIDI input, or LTC on an audio input (pick its channel). It is set for this computer, not saved in the show. See [Timecode](10-timeline-and-timecode.md#timecode).
+- **MIDI devices**: each connected device, whether Helon uses it, **Send feedback (lights and faders)**, its **Template**, and **Pads follow the bank** for Launchpads.
 
 ## OSC
 
-- **OSC input**: on/off, the incoming port (7000 by default), and **Listen on** (which network card).
-- **Accept OSC from**: only these senders are heard. Separate addresses with commas, and write a range as `192.168.1.0/24`.
-- **OSC output**: the outgoing address and port, and **Send OSC feedback**.
-- The list of built-in commands that work without mapping.
+- **OSC input**: **Receive OSC**, the **Incoming port** (7000 by default), and **Listen on** (which network card).
+- **Accept from**: only these senders are heard. Separate addresses with commas, and write a range as `192.168.1.0/24`.
+- **OSC output**: **Send OSC feedback**, the **Outgoing address**, and the **Outgoing port** (7001 by default).
+- **Built-in addresses**: the commands that work without mapping.
 
 See the [OSC command reference](17-osc-reference.md).
 
 ## Project
 
-- **Live edit**: the priority of live edits, and what happens to live edits.
+These settings are saved in the show.
+
+- **Live edit priority**: **High** puts the LIVE programmer above every scene; **Normal** merges it with scenes.
+- **Live edit data**: **Always keep live edit data** puts LIVE values aside while you EDIT a scene and brings them back; **Discard live edit data** releases them when you start editing.
+- **Color turns the light on**: the first color you give a light also raises its dimmer to full, if nothing has set the dimmer. Turn it off to keep color and brightness apart.
 
 Next: [Keyboard shortcuts →](16-keyboard-shortcuts.md)

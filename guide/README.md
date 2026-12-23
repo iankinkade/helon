@@ -26,7 +26,7 @@ This guide is for anyone who runs lights with Helon. That includes a band's ligh
 
 10. [Timeline and timecode](10-timeline-and-timecode.md): Super scenes, audio tracks, automation, and MTC and LTC
 11. [Cue lists](11-cue-lists.md): tracking cues, timing, and follow and hang
-12. [Controllers and remotes](12-controllers-and-remotes.md): keyboard, MIDI, Touch pages, the phone remote, OSC, DMX input, audio levels, and clock triggers
+12. [Controllers and remotes](12-controllers-and-remotes.md): keyboard, MIDI, Touch pages, operator view, the phone remote, OSC, DMX input, audio levels, and clock triggers
 13. [The visualizer](13-visualizer.md): 2D and 3D views and the stage builder
 
 ## Reference
@@ -36,6 +36,12 @@ This guide is for anyone who runs lights with Helon. That includes a band's ligh
 16. [Keyboard shortcuts](16-keyboard-shortcuts.md)
 17. [OSC command reference](17-osc-reference.md)
 18. [Troubleshooting and FAQ](18-troubleshooting.md)
+
+## How-to guides
+
+19. [WLED LED strips](19-wled.md): play WLED strips and matrices over sACN or Art-Net
+20. [A backup computer](20-backup-computer.md): a second computer that takes over with sACN priority
+21. [OBS and Twitch](21-obs-and-twitch.md): lights that follow your stream, and safe chat rewards
 
 ## Words used in this guide
 

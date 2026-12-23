@@ -1,0 +1,39 @@
+Helon - Terms of use
+Copyright (c) 2026 Ian Kinkade. All rights reserved.
+
+1. Free to use
+   You may download, install, and use Helon free of charge, on as many computers as you like, for any
+   purpose, including paid and commercial work such as concerts, services, venues, and events.
+   You may give the unchanged installer to others, as long as you charge nothing for it.
+
+2. What you may not do
+   You may not sell Helon, rent it out, or include it in a product you sell. You may not change it,
+   reverse engineer it, decompile it, or take it apart, except where the law allows this in spite of
+   these terms. You may not remove or change copyright notices, or present Helon as your own work.
+
+3. Your shows are yours
+   Shows, fixture profiles, and other files you make with Helon belong to you.
+
+4. Privacy
+   Helon collects no personal data and sends no usage statistics. Your shows and settings stay on
+   your computer. Helon goes online only for:
+   - checking GitHub for a new version of Helon (this can be turned off in Settings);
+   - the online fixture library, when you open it.
+   Crash reports are kept on your computer and go nowhere unless you send one yourself.
+   Lighting data (Art-Net, sACN) and the phone remote stay on your own network.
+
+5. No warranty
+   Helon is provided "as is", without warranty of any kind, express or implied, including fitness for
+   a particular purpose. Lighting equipment can fail, overheat, or move unexpectedly. You are
+   responsible for the safe rigging and use of your equipment, and for having a way to stop it.
+
+6. Limit of liability
+   To the extent the law allows, the copyright holder is not liable for any damages arising from the
+   use of, or inability to use, Helon, including lost income, damaged equipment, or a cancelled show.
+
+7. Changes and ending
+   These terms come with each version and may change in later versions. If you break them, your
+   right to use Helon ends.
+
+8. Other software
+   Helon includes components made by others, each under its own license. See Third-party notices.
