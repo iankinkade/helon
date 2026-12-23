@@ -37,7 +37,7 @@ You can change the last two later in **Edit → Settings → General → Scenes*
 
 ### The getting-started checklist
 
-After the welcome guide, a checklist under the top bar leads you to your first scene: **Add lights**, **Connect**, **Select lights**, **Pick a color**, **Save a scene**, and **Play it**. Steps tick themselves as you do them. **Show me** points at the control you need. You can minimize or close the list, and **Help → Getting started** opens it again.
+After the welcome guide, a checklist under the top bar leads you to your first scene: **Add lights**, **Connect**, **Starter show** (optional: **Make starter show** or **Skip**), **Select lights**, **Pick a color**, **Save a scene**, and **Play it**. Steps tick themselves as you do them. **Show me** points at the control you need. You can minimize or close the list, and **Help → Getting started** opens it again.
 
 Once your lights are patched, Helon can also make a first show for you: press **Starter show** in **Setup → Patch** for washes, chases, moves, and a Touch page in one click. See [the starter show](02-first-show.md#shortcut-the-starter-show).
 
