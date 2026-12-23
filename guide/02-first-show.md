@@ -38,7 +38,7 @@ Helon then opens **Control** on a new **Starter** bank, with:
 - **Groups** for each kind of light (Color lights, White lights, Dimmers, Moving heads), when you have more than one kind. A group you already have with the same lights is used instead.
 - A **Starter** Touch page with a button for each scene, the Grand Master, Blackout, Stop all, a color wheel, a pan/tilt pad for moving heads, and group faders.
 
-Looks and chases replace each other when you start them, and so do moves. The starter show only sets dimmers, colors, open shutters, and pan/tilt. It never sets strobe, lamp, or reset channels, and it leaves out strobes, smoke machines, and effect lights such as lasers.
+Looks and chases replace each other when you start them, and so do moves. The starter show only sets dimmers, colors, open shutters, and pan/tilt. It never sets strobe, lamp, or reset channels, and it leaves out strobes, smoke machines, and lasers. Other effect lights take part only when they have a dimmer and RGB and no strobe channel. Moves aim a little toward the stage, as in the demo.
 
 It is one step: **Undo** (Ctrl+Z) takes it all away again. Making it again asks first, then replaces the scenes on the Starter bank and the Starter Touch page. Your other scenes and pages stay.
 
