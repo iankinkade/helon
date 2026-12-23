@@ -1,11 +1,10 @@
 # 17. OSC command reference
 
-
 **API version 1.** Commands Helon understands over OSC with no mapping, for TouchOSC, Bitfocus Companion (Stream
 Deck), Open Stage Control, QLab, scripts, and other consoles. The addresses below stay the same within a version: a
 change that would break an existing button gets a new version, and this page says what changed.
 
-For anything not listed here, use **Mappings → Map OSC**: pick a target in the console, then send any address from
+For anything not listed here, use **Controller mapping → Map OSC**: pick a target in the console, then send any address from
 your controller to link the two.
 
 ## Setting up
@@ -111,8 +110,8 @@ strip.
 
 ## Rules
 
-- **The console's name may lead.** `/<name>/lc/gm` works the same as `/lc/gm`, where `<name>` is the instance name
-  in Settings → General (default `Helon`, any case; spaces as `%20`). A message with another name in front is
+- **The console's name may lead.** `/<name>/lc/gm` works the same as `/lc/gm`, where `<name>` is the **Remote instance name**
+  in **Settings → General** (default `Helon`, any case; spaces as `%20`). A message with another name in front is
   ignored, so with two consoles on one network, `/Stage/lc/go` reaches only the one named Stage. Plain `/lc/...`
   reaches every console that hears it.
 - **Mappings come first.** If Map OSC linked an address to something, that mapping runs and the built-in command for

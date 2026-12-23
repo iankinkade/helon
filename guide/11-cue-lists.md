@@ -7,8 +7,10 @@ Cue lists are off at first. Turn them on in **Edit → Settings → General → 
 ## Making a cue list
 
 1. Set the first look in the programmer.
-2. Press **Cue List** in the bank's **New scene** column. Its tile sits in the bank like any scene. Cue 1 is the programmer, and many cue lists can play at once.
-3. Select the tile and press **Edit cues** (or **Ctrl+E**, right-click → **Open cue list**, or **Cues** above the 2D layout). The cue list editor shows the cues as a table, in place of the layout. **◂ Layout** goes back.
+2. Press **Cue List** in the bank's **New scene** column (in Simple controls, it is in **+ New scene ▾**). Give it a name and press **Create**. Cue 1 is the programmer. With nothing in the programmer, cue 1 starts empty.
+3. The cue list editor opens. It shows the cues as a table, in place of the layout. **◂ Layout** goes back.
+
+The cue list's tile sits in the bank like any scene, and many cue lists can play at once. To open the editor again, select the tile and press **Edit cues** (or **Ctrl+E**, right-click → **Open cue list**, or **Cues** above the 2D layout). The menu at the top of the editor switches between cue lists.
 
 ## Playing
 
@@ -19,7 +21,7 @@ Cue lists are off at first. Turn them on in **Edit → Settings → General → 
 | **Pause** | Holds the fades and the wait. Press again to carry on. |
 | **Release** | Fades the list out. |
 
-**Double-click** a row to go straight to that cue.
+**Double-click** a row to go straight to that cue. The cue playing shows next to the buttons, and on the cue list's tile.
 
 ## Tracking
 
@@ -27,18 +29,20 @@ A cue stores only what it changes. If cue 1 sets the pars blue and cue 2 only mo
 
 ### Recording cues
 
-- **Record cue** stores the programmer as a **new cue** after the selected one. It keeps only what differs from the look at that point.
-- **Update cue** adds the programmer's changes to the **selected** cue.
-- **Cue only** (next to Record): the values you record go back to what they were in the next cue, so the change stays in this one cue. Use it for a one-off moment, like a flash of red, without changing the cues after it.
+- **Record cue** stores the programmer as a **new cue** after the selected one. It keeps only what differs from the look at that point. The button shows the number the new cue gets, such as **Record cue 3**.
+- **Update cue** adds the programmer's changes to the **selected** cue (for example **Update cue 2**).
+- **Cue only** (the box next to them): the values you record go back to what they were in the next cue, so the change stays in this one cue. Use it for a one-off moment, like a flash of red, without changing the cues after it.
+
+You can also record without the editor: right-click the cue list's tile → **Record next cue** or **Update current cue**.
 
 ### Numbers
 
-Cue numbers go up the list. Type a number to change one. A **point cue** like **2.5** goes between 2 and 3, so you can add a cue without renumbering.
+Cue numbers go up the list. Type a number in the **Cue** column to change one. The **Name** column gives a cue a name. A **point cue** like **2.5** goes between 2 and 3, so you can add a cue without renumbering.
 
 ### Changing cues
 
 - **Edit** on a row loads that cue's changes into the programmer to work on them. Press it again to stop.
-- **Deleting a cue** keeps the look of the cues after it: what it changed carries into the next cue.
+- **✕** on a row deletes the cue. **Deleting a cue** keeps the look of the cues after it: what it changed carries into the next cue.
 
 ### Releasing values
 
@@ -59,7 +63,7 @@ Cue numbers go up the list. Type a number to change one. A **point cue** like **
 | **Delay** | Waits this many seconds after GO before the fade up starts. |
 | **Delay down** | The same for the fade down. Empty means the same as Delay. |
 
-The cues fade with the cue list's **fade curve** (Playback ▾ in its settings bar).
+The cues fade with the cue list's **fade curve** (**Playback ▾** in its settings bar, or **Timing & playback ▾** in Simple controls).
 
 ## Follow and hang
 
@@ -73,8 +77,17 @@ Chain follows to build a sequence that runs on its own after one GO.
 
 ## Controlling a cue list from outside
 
-- In any **Mappings** mode, click **GO**, **Back**, or **Pause** in the cue list editor, then press the key, pad, or button. That control then runs **that** cue list, whatever is selected in the bank. The bank's own transport buttons act on the scene selected in the bank instead.
+- In any **Controller mapping** mode (Map Keyboard, Map MIDI, and so on), click **GO**, **Back**, or **Pause** in the cue list editor, then press the key, pad, or button. That control then runs **that** cue list, whatever is selected in the bank. The bank's own transport buttons act on the scene selected in the bank instead.
 - In the action menus (**Choose action…** in Map Keyboard, **Button action…** in Map MIDI, OSC, or DMX, and a Touch button's action), **Cue list** lists each cue list with GO, Back, and Pause. A mapped GO lights while its cue list plays.
 - OSC controllers can use `/lc/cue/<n or name>/go`, `/back`, `/pause`, `/release`, and `/goto <cue number>` with no mapping. See the [OSC command reference](17-osc-reference.md).
+
+## Printing a cue sheet
+
+**File → Export** makes a paper or spreadsheet copy of every cue list, for the crew:
+
+- **Cue sheet (CSV)…** saves every cue of every cue list as a spreadsheet: the cue list, cue number, name, Up, Down, Delay, Delay down, Wait (follow or hang), and how many lights the cue changes. It opens in Excel, LibreOffice, and Google Sheets.
+- **Print cue sheet…** opens the print dialog. To get a PDF, pick **Microsoft Print to PDF**.
+
+Both are grayed out when the show has no cue lists.
 
 Next: [Controllers and remotes →](12-controllers-and-remotes.md)
