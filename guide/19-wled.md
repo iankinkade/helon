@@ -68,7 +68,7 @@ If a board needs more than one universe, it uses the next ones in order. Leave a
 2. Open **Advanced**. Under **sACN (E1.31)**, set **Transmit mode** to **Unicast**.
 3. In **Unicast targets**, type the WLED board's IP address. Add one line per board. Every universe is sent to each target.
 
-sACN boxes don't answer, so WLED never shows up in **Look for my box** or in a node list. That's normal.
+sACN boxes don't answer, so WLED never shows up in **Find interfaces** or in a node list. That's normal.
 
 **Art-Net**
 

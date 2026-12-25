@@ -10,18 +10,24 @@ Report it privately instead: go to the **Security** tab of this repository and p
 - what an attacker could do, and from where (the same computer, the lighting network, the internet, a show file),
 - the steps to reproduce it.
 
-You will get an answer within a week. Fixes ship as a normal update, which installed copies download by themselves.
+You will get an answer within a week. Fixes ship as a normal update. Copies on Windows download it by themselves, and copies on a Mac say that it is out.
 
 ## Supported versions
 
-Only the latest release gets security fixes. Helon updates itself, so keep automatic updates on (Settings → General → Updates).
+Only the latest release gets security fixes. Keep the automatic update check on (Settings → General → Updates). On a Mac, install the new version when Helon says it is out.
 
 ## Verifying a download
 
-Download Helon only from this repository's [releases page](https://github.com/iankinkade/helon/releases). Each release has a `SHA256SUMS.txt` file. To check an installer, run this in PowerShell:
+Download Helon only from this repository's [releases page](https://github.com/iankinkade/helon/releases). Each release has a `SHA256SUMS.txt` file. To check a download on Windows, run this in PowerShell:
 
 ```powershell
-Get-FileHash .\Helon-Setup-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\Helon-Setup-1.5.1.exe -Algorithm SHA256
+```
+
+On a Mac, run this in Terminal (use `x64` for an Intel Mac):
+
+```sh
+shasum -a 256 Helon-1.5.1-arm64.dmg
 ```
 
 The hash must match the one in `SHA256SUMS.txt`. Releases on this repository are immutable: once published, their files and tag can't be changed.

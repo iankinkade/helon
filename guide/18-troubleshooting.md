@@ -4,7 +4,7 @@
 
 Work down this list:
 
-1. **Is output on?** The status bar shows a red **⚠ No output** button when nothing is sent to the lights. Click it to open **Setup → Output**, then switch on **Send Art-Net**, **Send sACN**, or **Send over USB** on the card for your box. **Look for my box** on the same page searches the network and USB and says what to check.
+1. **Is output on?** The status bar shows a red **No output** button when nothing is sent to the lights. Click it to open **Setup → Output**, then switch on **Send Art-Net**, **Send sACN**, or **Send over USB** on the card for your box. **Find interfaces** on the same page searches the network and USB and says what to check.
 2. **Is something playing?** Check that the **Grand Master** is up and **Blackout** is off. The status bar shows **Blackout on** or **Grand Master at 0%** when they make everything dark: click it to undo. Then press a scene, or raise Intensity in the programmer.
 3. **Right network?** In **Setup → Output → Advanced → Network interface**, pick the network card that is connected to the lighting network, especially if you also have Wi-Fi. See [Helon uses another network](#helon-uses-another-network) below.
 4. **Same subnet?** The computer and the nodes must be on the same subnet. For example, a computer at `192.168.1.20` can't reach a node at `2.0.0.10` unless you add a matching address. Check the node's address on its screen or in its manual.
@@ -25,6 +25,10 @@ When Windows first asks whether Helon may use the network, allow it on **private
 
 Also make sure the lighting network is set to **Private**, not Public, in Windows network settings.
 
+### On a Mac
+
+If no light gets data, macOS may be blocking Helon. Open **System Settings → Privacy & Security → Local Network** and turn Helon on. If you use the macOS firewall (**System Settings → Network → Firewall**), let Helon accept incoming connections, for discovery, OSC, and the phone remote.
+
 ## Helon uses another network
 
 If the network you chose is unplugged or has no address, the Output page says **The network you chose is not there now, so Helon uses another one until it is back**. Plug it back in, or press **Choose the network** to pick another. Helon notices a network that comes back or changes its address within a few seconds. **Rescan** next to **Network interface** looks again at once.
@@ -38,9 +42,9 @@ The **Art-Net** card says **another program uses the Art-Net port**, and **Advan
 - Make sure **Send over USB** is on in **Setup → Output**.
 - Unplug and replug it. Helon looks for interfaces every couple of seconds.
 - If the USB card says the port **is in use by another program**, close that program or the interface's own utility. Helon keeps trying and picks it up once it is free.
-- For a clone that isn't recognized, add it by its COM port in **Edit → Settings → Devices → Add ▾ → USB DMX interface on a serial port…** (Windows **Device Manager → Ports** shows the number).
+- For a clone that isn't recognized, add it by its COM port in **Edit → Settings → Devices → Add ▾ → USB DMX interface on a serial port…** (Windows **Device Manager → Ports** shows the number). On a Mac, the port looks like `/dev/tty.usbserial-…`.
 - Install the FTDI driver if Windows doesn't show a COM port for it.
-- Helon works with the Enttec DMX USB Pro and boxes that act like it, not with plain "Open DMX" cables.
+- A plain **Open DMX** cable can't answer, so Helon never finds it by itself. Press **Use as Open DMX** on the USB card. See [Open DMX cables](03-output-and-hardware.md#open-dmx-cables). If its lights flicker, close other programs: the computer makes the DMX signal for these cables.
 
 ## The red warning square appeared
 
@@ -68,7 +72,7 @@ Helon refuses files that are far bigger than any real file of their kind, or tha
 ## I can't edit anything
 
 - **Locked** in the top bar means the console is locked. Press **Ctrl+L**, or **Edit → Unlock…**. See [Lock](14-shows-and-files.md#lock).
-- Full-screen Touch pages with **Blackout** and **Hold to exit** at the top right is [operator view](12-controllers-and-remotes.md#operator-view). To leave, press and hold **Hold to exit** (or **Esc**) for 2 seconds, or press **Ctrl+L** and choose **Leave**. If Helon opens in operator view every time, untick **Start in operator view when Helon opens on this computer** in **••• → View → Operator view…**, then press **Cancel**.
+- Full-screen Touch pages with **Blackout** and **Hold to exit** at the top right is [operator view](12-controllers-and-remotes.md#operator-view). To leave, press and hold **Hold to exit** (or **Esc**) for 2 seconds, or press **Ctrl+L** and choose **Leave**. If Helon opens in operator view every time, untick **Start in operator view when Helon opens on this computer** in **☰ → View → Operator view…**, then press **Cancel**.
 
 ## The phone remote wants a new code
 
@@ -78,23 +82,34 @@ On some computers Helon can't store the access code safely. Then the remote gets
 
 The installer is not code-signed yet. Click **More info → Run anyway**. Only download Helon from the [official releases page](https://github.com/iankinkade/helon/releases).
 
+## macOS won't open Helon
+
+The Mac app is not code-signed yet, so macOS blocks it the first time. Try to open it once, then go to **System Settings → Privacy & Security**, scroll down, and choose **Open Anyway**. You need to do this again after you install a new version.
+
+If macOS says the app doesn't work on this Mac, you may have the file for the other chip: **arm64** is for Apple silicon, **x64** for Intel.
+
+## The Mac asks for a password for the Keychain
+
+Helon stores the phone remote's access code in the macOS Keychain, so macOS may ask for your login password when you use the remote. It can ask again after you install a new version, because the app is not signed yet. If you say no, your saved code is kept, but the remote uses a new one until Helon starts again and you allow it. Without the remote, Helon never asks.
+
 ## Updates
 
 - **Help → Check for Updates…** shows where an update is and any error.
 - **"Could not check for updates: No internet connection"**: the check needs internet access. Connect, then press **Check again**.
 - **"Updates work only in the installed app"**: you are running a development build.
+- **On a Mac**, Helon can't install updates by itself yet. Click **Update to *version*…** in the status bar, open the download page, and drag the new Helon into Applications over the old one.
 - An update **never installs during a show**. It installs when you quit, or when you press **Restart and update** (it saves the show first if it has changes).
 
 ## Helon crashed
 
 Your work is safe: the next launch brings back the recovery copy. After a crash, Helon asks whether to **Save report**. Reports stay on this computer and hold no show or personal files. To send one with a bug report, open **Help → Crash reports…**, press **Copy**, and paste it into a [new issue](https://github.com/iankinkade/helon/issues/new/choose), or press **Email…**.
 
-The logs are in `%APPDATA%\Helon\logs` if you are asked for them.
+If you are asked for the logs, they are in `%APPDATA%\Helon\logs` on Windows, and in `~/Library/Application Support/Helon/logs` on a Mac.
 
 ## FAQ
 
 **Is there a Mac version?**
-Not yet. Helon runs on Windows 10 and 11.
+Yes, since version 1.5.0. It needs macOS 13 or later, on Apple silicon or Intel. See [Install on a Mac](01-getting-started.md#install-on-a-mac).
 
 **How many universes can I use?**
 Helon is built for typical rigs of 16 universes, and it handles 64 or more. The limit in practice is your network and your nodes.

@@ -8,8 +8,8 @@ The **Groups** bar sits above the 2D layout, on Control and on Setup → Patch. 
 
 - **Click** a group tab to show its layout. A **New scene** button then uses that group's fixtures.
 - **Double-click** a tab to select its fixtures, in group order.
-- **Select all N**, at the end of the bar, selects the fixtures of the group shown, in group order (for **All**, by fixture number).
-- **Right-click** a tab, or press its **…** button, for more: **Select fixtures**, **Add selection**, **Replace with selection**, **Rename**, and **Delete group…**. Deleting a group leaves its fixtures patched.
+- **Select all** (in Full controls it shows how many, like **Select all 8**), at the end of the bar, selects the fixtures of the group shown, in group order (for **All**, by fixture number).
+- **Right-click** a tab, or press its **…** button, for more: **Select fixtures**, **Add selection**, **Replace with selection**, **Rename** (F2), and **Delete group…**. Deleting a group leaves its fixtures patched.
 - **+** at the end of the bar makes a new group from the selected fixtures, or an empty one if nothing is selected.
 
 You can also right-click fixtures on the layout or the patch grid and pick **Add to group**, **Remove from group**, or **Create new group**.
@@ -81,6 +81,7 @@ Right-click a tile for the same fixture menu as on the patch grid. On a group's 
 - The buttons on the toolbar arrange the selection in pick order: **grid** (▦), **circle** (◯), **arc** (◠), **row** (⋯), or **column** (⋮).
 - The buttons down the left side **align** the selection (left, center, right, top, middle, bottom) and **space it evenly** across or down.
 - With Simple controls, select two or more tiles and use **Arrange ▾** for all of these.
+- On a Mac trackpad, two fingers move the view and a pinch zooms.
 - Zoom with the mouse wheel or **–** and **+**. **Fit** fits all tiles. Pan with Space+drag, a middle-button drag, or the **Pan** tool.
 
 While the show is locked (Ctrl+L), tiles can't be moved and groups can't be changed.

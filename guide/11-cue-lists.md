@@ -7,8 +7,10 @@ Cue lists are off at first. Turn them on in **Edit → Settings → General → 
 ## Making a cue list
 
 1. Set the first look in the programmer.
-2. Press **Cue List** in the bank's **New scene** column (in Simple controls, it is in **+ New scene ▾**). Give it a name and press **Create**. Cue 1 is the programmer. With nothing in the programmer, cue 1 starts empty.
-3. The cue list editor opens. It shows the cues as a table, in place of the layout. **◂ Layout** goes back.
+2. Press **Cue List** in the bank's **New scene** column (in Simple controls, it is under the **▾** beside **+ New scene**). Give it a name and press **Create**. Cue 1 is the programmer. With nothing in the programmer, cue 1 starts empty.
+3. The cue list editor opens. It shows the cues as a table, in place of the layout. **Layout** goes back.
+
+![The cue list editor with four cues, and cue 2 playing](../docs/images/cue-list.png)
 
 The cue list's tile sits in the bank like any scene, and many cue lists can play at once. To open the editor again, select the tile and press **Edit cues** (or **Ctrl+E**, right-click → **Open cue list**, or **Cues** above the 2D layout). The menu at the top of the editor switches between cue lists.
 
@@ -30,6 +32,7 @@ A cue stores only what it changes. If cue 1 sets the pars blue and cue 2 only mo
 ### Recording cues
 
 - **Record cue** stores the programmer as a **new cue** after the selected one. It keeps only what differs from the look at that point. The button shows the number the new cue gets, such as **Record cue 3**.
+- The programmer keeps the look after you record a cue, because the next cue builds on it.
 - **Update cue** adds the programmer's changes to the **selected** cue (for example **Update cue 2**).
 - **Cue only** (the box next to them): the values you record go back to what they were in the next cue, so the change stays in this one cue. Use it for a one-off moment, like a flash of red, without changing the cues after it.
 
@@ -86,7 +89,7 @@ Chain follows to build a sequence that runs on its own after one GO.
 **File → Export** makes a paper or spreadsheet copy of every cue list, for the crew:
 
 - **Cue sheet (CSV)…** saves every cue of every cue list as a spreadsheet: the cue list, cue number, name, Up, Down, Delay, Delay down, Wait (follow or hang), and how many lights the cue changes. It opens in Excel, LibreOffice, and Google Sheets.
-- **Print cue sheet…** opens the print dialog. To get a PDF, pick **Microsoft Print to PDF**.
+- **Print cue sheet…** opens the print dialog. To get a PDF, pick **Microsoft Print to PDF** on Windows, or **PDF → Save as PDF** on a Mac.
 
 Both are grayed out when the show has no cue lists.
 

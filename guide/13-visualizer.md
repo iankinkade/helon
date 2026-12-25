@@ -2,7 +2,7 @@
 
 The visualizer draws your stage with the lights doing what they are told: colors, intensity, positions, gobos, and beams. Use it to program before the rig is up, or to see the parts of the rig you can't see from the desk.
 
-Open it with **Visualizer** in the layout toolbar (with simple controls: **View ▾** → **Visualizer**), or **Tools → Visualizer**. It takes the place of the 2D layout. **Layout** goes back. The **⧉** button opens it in its own window, for a second screen.
+Open it with **Visualizer** in the layout toolbar (with Simple controls: **View ▾** → **Visualizer**), or **Tools → Visualizer**. It takes the place of the 2D layout. **Layout** goes back. The **⧉** button opens it in its own window, for a second screen.
 
 **2D** and **3D** at the top switch between the two views.
 
@@ -15,7 +15,8 @@ Open it with **Visualizer** in the layout toolbar (with simple controls: **View 
 - **Rig height** sets how high the fixtures hang, in meters, which sets how big the pools are. It is for fixtures that have no 3D place of their own.
 - **Labels** shows fixture numbers (FIDs) when you zoom in.
 - Click a fixture to select it. **Ctrl** or **Shift** + click adds to the selection.
-- Drag to pan. Zoom with the mouse wheel, **−** / **+**, and **Fit** (or double-click an empty spot).
+- Drag to pan. On a Mac trackpad, two fingers pan and a pinch zooms.
+- Zoom with the mouse wheel, **−** / **+**, and **Fit** (or double-click an empty spot).
 
 ## 3D
 

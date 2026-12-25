@@ -6,7 +6,7 @@ Effects change values over time: a rainbow across the pars, a circle on the head
 
 ## Three ways to run an effect
 
-1. **As its own scene.** Select fixtures in the order the effect should travel, then press **Color FX**, **Chaser FX**, **Move FX**, **Value FX**, or **Curve FX** in the bank's **New scene** column. With Simple controls, use the **+ New scene ▾** menu instead, under **An effect on the selected lights**. With nothing selected, the effect uses the group tab you clicked last. The scene starts at once, and you tune it in the settings bar under the bank.
+1. **As its own scene.** Select fixtures in the order the effect should travel, then press **Color FX**, **Chaser FX**, **Move FX**, **Value FX**, or **Curve FX** in the bank's **New scene** column. With Simple controls, use the **▾** beside **+ New scene** instead, under **An effect on the selected lights**. With nothing selected, the effect uses the group tab you clicked last. The scene starts at once, and you tune it in the settings bar under the bank.
 2. **In an FX rack.** Every scene, and the programmer, has an **FX rack**: a list of effects that run on top of its look. Open the **FX** tab on the right. Pick the rack with **Scene: *name*** or **Programmer**, select fixtures, press **+ Add FX**, and pick a type. In EDIT, the rack is the edited scene's.
 3. **From a channel strip.** In the programmer, press **▶** on a channel's strip. It adds an effect on that channel to the programmer's rack: a sine wave, a swing around the position for pan and tilt, or a step through the slots for a wheel. Press **▶** again to stop it, or right-click it to edit it in the **FX** tab.
 
@@ -80,7 +80,7 @@ To change a point, press **Go to** on it, drag the heads, and press **Save here*
 
 ### Curve FX
 
-Draw your own curve over one cycle. Click empty space to add a point and drag points to move them. Double-click or right-click a point to remove it. Pick the **Channel** it drives, like Value FX.
+Draw your own curve over one cycle. Click empty space to add a point and drag points to move them. Double-click or right-click a point to remove it. The arrow keys move the point that has the focus. Pick the **Channel** it drives, like Value FX.
 
 ## Effects and the masters
 
@@ -94,6 +94,6 @@ Draw your own curve over one cycle. Click empty space to add a point and drag po
 
 ## FX racks as files
 
-**Export** saves a rack's effects as an `.lfx` file, with the fixtures they ran on. **Import** adds the effects from an `.lfx` file to a rack. Use this to reuse a favorite set of effects in another show. A scene's right-click menu also has **Export FX racks** and **Import FX racks**.
+**Export** (with Simple controls, in the **⋯** menu of the FX tab) saves a rack's effects as an `.lfx` file, with the fixtures they ran on. **Import** adds the effects from an `.lfx` file to a rack. Use this to reuse a favorite set of effects in another show. A scene's right-click menu also has **Export FX racks** and **Import FX racks**.
 
 Next: [Pixel mapping and video →](09-pixel-mapping-and-video.md)

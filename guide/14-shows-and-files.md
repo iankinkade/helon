@@ -4,11 +4,11 @@
 
 A show is **one `.lshow` file**. It holds the patch, the groups and layouts, presets, scenes, banks, effects, Touch pages, mappings, the stage, and the timelines. It also carries a copy of every fixture profile the show uses, so it opens on another computer with nothing missing.
 
-The **•••** menu (top left) holds the **File** menu:
+The **☰** menu (top left) holds the **File** menu:
 
 | Action | Menu | Keys |
 |---|---|---|
-| New show | File → New | Ctrl+N |
+| New show (opens on Setup → Patch) | File → New | Ctrl+N |
 | Open | File → Open… | Ctrl+O |
 | Open a recent show | File → Open Recent | |
 | Add the lights of another show | File → Import patch… | |
@@ -18,7 +18,9 @@ The **•••** menu (top left) holds the **File** menu:
 | Save as | File → Save As… | Ctrl+Shift+S |
 | Open the show's folder | File → Show in folder | |
 
-Double-clicking a `.lshow` file opens it in Helon. When you open a show while the current one has unsaved changes, Helon asks to save them first. It asks again before it quits.
+Double-clicking a `.lshow` file opens it in Helon. When you open a show while the current one has unsaved changes, Helon asks to save them first. It also asks before it quits, or opens a show from Explorer or Finder, **while scenes play**, even when everything is saved.
+
+> **Check the output after you open someone else's show.** A show file carries its Art-Net and sACN settings (addresses, transmit modes, and priority), and opening it uses them. Your USB interfaces stay as they are. Look at **Setup → Output** before you go live.
 
 **File → Open Recent → Clear recent** empties the recent list.
 
@@ -39,7 +41,7 @@ Both are one Undo step.
 
 - **Patch sheet (CSV)…** saves every patched light as a spreadsheet: FID, name, maker, model, mode, channels, universe, start address, last channel, and groups.
 - **Cue sheet (CSV)…** saves every cue of every cue list: number, name, timings, and how many lights each cue changes.
-- **Print patch sheet…** and **Print cue sheet…** open the print dialog. To make a PDF, pick **Microsoft Print to PDF**.
+- **Print patch sheet…** and **Print cue sheet…** open the print dialog. To make a PDF, pick **Microsoft Print to PDF** on Windows, or **PDF → Save as PDF** on a Mac.
 - The patch items are grayed out when no lights are patched, and the cue items when the show has no cue lists.
 
 CSV files open in Excel, LibreOffice, and Google Sheets.
@@ -96,6 +98,6 @@ If the engine, a window or the app hits an error, Helon asks whether to **save a
 |---|---|
 | Your shows | Wherever you save them |
 | Backups | A `Backups` folder next to each show |
-| Settings, your fixture library, logs, crash reports, the recovery copy | `%APPDATA%\Helon` |
+| Settings, your fixture library (`fixtures`), logs (`logs`), crash reports, the recovery copy | Windows: `%APPDATA%\Helon`<br>Mac: `~/Library/Application Support/Helon` |
 
 Next: [Settings →](15-settings.md)

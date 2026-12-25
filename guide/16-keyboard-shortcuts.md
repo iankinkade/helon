@@ -1,6 +1,21 @@
 # 16. Keyboard shortcuts
 
-Press **?** in Helon (or **••• → Help → Keyboard shortcuts**) to see this list, along with the keys mapped in the current show.
+Press **?** in Helon (or **☰ → Help → Keyboard shortcuts**) to see this list, along with the keys mapped in the current show.
+
+## Keys on a Mac
+
+This guide names the Windows keys. On a Mac, Helon's menus and tooltips show the Mac ones: **⌘** for Ctrl, **⌥** for Alt, **⇧** for Shift, and **⌫** for Del. These are different:
+
+| Action | Windows | Mac |
+|---|---|---|
+| Redo | Ctrl+Y or Ctrl+Shift+Z | ⇧⌘Z |
+| History | Ctrl+H | ⇧⌘H |
+| Full screen | F11 | ⌃⌘F |
+| Quit | Alt+F4 | ⌘Q |
+| Close a detached window or the Touch window | | ⌘W |
+| Keep a scene on its bank while you drag it to another | hold Ctrl | hold ⌥ |
+
+On a trackpad, two fingers move the 2D layout and the visualizer, and a pinch zooms them. A pinch also zooms the timeline. If a mouse with smooth scrolling moves the view instead of zooming it, hold **⌘** while you scroll.
 
 ## Anywhere
 
@@ -23,12 +38,15 @@ Press **?** in Helon (or **••• → Help → Keyboard shortcuts**) to see t
 | **Ctrl+Shift+P** | Map Ports |
 | **Ctrl+Shift+O** | Map OSC |
 | **T** | Tap tempo |
+| **Ctrl+,** | Settings |
+| **F2** | Rename what has the focus: a scene, bank, group, preset, Touch page, or the selected lights |
+| **Shift+F10** | The right-click menu of what has the focus |
 | **F11** | Full screen |
 | **F6** / **Shift+F6** | Next / previous area: top bar, scenes, layout, programmer, status bar |
 | **Esc** | Close a dialog or menu; leave a mapping mode |
 | **Alt+F4** | Quit |
 
-**T** and **?** do nothing while you are typing in a box. While the console is locked, **Ctrl+N**, **Ctrl+O**, undo, and redo do nothing.
+**T** and **?** do nothing while you are typing in a box. **Settings → MIDI / Audio / BPM → Tap the tempo with the T key** turns **T** off. While the console is locked, **Ctrl+N**, **Ctrl+O**, undo, and redo do nothing.
 
 ## Tempo
 
@@ -45,7 +63,7 @@ These work when the scene bank has the focus and the console is not locked.
 | Keys | Action |
 |---|---|
 | **Del** | Delete the selected scene |
-| **Ctrl+R** | Rename |
+| **F2** / **Ctrl+R** | Rename |
 | **Ctrl+D** | Duplicate |
 | **Ctrl+E** | Edit (programmer, timeline, or cue list editor) |
 | **Ctrl+B** | Edit blind |
@@ -72,7 +90,7 @@ These work when the scene bank has the focus and the console is not locked.
 |---|---|
 | **Ctrl+A** | Select all fixtures |
 | **Del** / **Backspace** | Remove the selected fixtures |
-| **Ctrl+R** | Rename |
+| **F2** / **Ctrl+R** | Rename |
 | **Ctrl+C** / **Ctrl+V** | Copy / paste fixtures |
 | **Ctrl+D** | Duplicate |
 | **← →** (Channel Check) | Previous / next channel |
@@ -95,8 +113,21 @@ These work when the scene bank has the focus and the console is not locked.
 |---|---|
 | **Del** / **Backspace** | Delete the selected block, point, or song |
 | **Esc** | Clear the selection |
+| **Arrow keys** | Move the block, song, point, or playhead that has the focus |
+| **Shift+arrow** on a block | Set its length |
 | **Alt+drag** | Place freely (no snap) |
 | **Ctrl+wheel** | Zoom |
+
+## Touch pages
+
+| Keys | Action |
+|---|---|
+| **Tab** | Next control |
+| **Enter** / **Space** | Press the button (Flash lasts while you hold the key) |
+| **Arrow keys** | Move a fader, pad, or wheel |
+| While editing: **Enter** | Open the control's settings |
+| While editing: **arrow keys** / **Shift+arrow** | Move / resize the control |
+| While editing: **Del** | Remove the control |
 
 ## Operator view
 

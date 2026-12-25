@@ -2,26 +2,36 @@
 
 # Helon
 
-**A live lighting console for Windows: DMX over Art-Net, sACN, and USB.**
+**A live lighting console for Windows and macOS: DMX over Art-Net, sACN, and USB.**
 
 Patch your rig, build looks and effects, and run the show from the keyboard, a MIDI controller, a touchscreen, or your phone.
 
 [![Latest release](https://img.shields.io/github/v/release/iankinkade/helon?label=download&style=for-the-badge&color=f08c2e)](https://github.com/iankinkade/helon/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge)](#system-requirements)
+[![macOS 13+](https://img.shields.io/badge/macOS-13%2B-555?style=for-the-badge&logo=apple)](#system-requirements)
 [![User guide](https://img.shields.io/badge/docs-user%20guide-444?style=for-the-badge)](guide/README.md)
 
-<img src="docs/images/hero.png" alt="Helon playing the demo show: the scene bank at the top, the 3D visualizer with moving heads and pars below" width="100%">
+<img src="docs/images/hero.png" alt="Helon playing the demo show: the scene bank at the top, and the 3D visualizer and the programmer's Color page below" width="100%">
 
 </div>
 
 ## Download
 
-1. Open the **[latest release](https://github.com/iankinkade/helon/releases/latest)** and download `Helon-Setup-<version>.exe`.
-2. Run it. Windows may show "Windows protected your PC" because the installer is not code-signed yet: choose **More info → Run anyway**.
-3. Start Helon. A one-page welcome guide asks what you will light; pick **Just looking** to open a **demo show** you can play right away.
+1. Open the **[latest release](https://github.com/iankinkade/helon/releases/latest)** and download the file for your computer:
+
+   | Computer | File |
+   |---|---|
+   | Windows 10 or 11 | `Helon-Setup-<version>.exe` |
+   | Mac with Apple silicon (M1 or later) | `Helon-<version>-arm64.dmg` |
+   | Mac with an Intel chip | `Helon-<version>-x64.dmg` |
+
+2. Install it. Helon is not code-signed yet, so your computer warns you the first time:
+   - **Windows:** run the installer. At "Windows protected your PC", choose **More info → Run anyway**.
+   - **macOS:** open the .dmg and drag Helon to Applications. Try to open it once, then go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+3. Start Helon. A one-page welcome guide asks about your type of show. Pick **Demo show** to open example lights and scenes you can play right away.
 4. Patched your own lights? **Make starter show** builds washes, chases, moves, and a Touch page from them in one click.
 
-Helon keeps itself up to date. A new version downloads in the background and installs when you quit, never in the middle of a show.
+On Windows, Helon keeps itself up to date. A new version downloads in the background and installs when you quit, never in the middle of a show. On a Mac, Helon tells you when a new version is out, and you download it from here.
 
 ## What it does
 
@@ -42,7 +52,7 @@ Drag fixtures onto the universe grid. Import **GDTF** and **Open Fixture Library
 <tr>
 <td valign="top">
 
-<img src="docs/images/programmer-color.png" alt="The programmer's color page with a color wheel and swatches">
+<img src="docs/images/programmer-color.png" alt="The programmer's Color page: a color picker and swatches, with four pars set to blue">
 
 </td>
 <td valign="top">
@@ -68,7 +78,7 @@ Color, chaser, move, value, and curve effects spread across groups using their s
 <tr>
 <td valign="top">
 
-<img src="docs/images/timeline.png" alt="The timeline editor with four tracks of scenes">
+<img src="docs/images/timeline.png" alt="The timeline editor with scenes on four tracks">
 
 </td>
 <td valign="top">
@@ -87,7 +97,20 @@ The visualizer draws your stage in **2D** or **3D**: trusses, beams, gobos, haze
 </td>
 <td valign="top">
 
-<img src="docs/images/visualizer-2d.png" alt="The 2D visualizer showing colored beams from above">
+<img src="docs/images/stage-builder.png" alt="The 3D visualizer and stage builder, with lights hung on a truss">
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+<img src="docs/images/touch.png" alt="A Touch page with scene buttons, faders, a pan and tilt pad, and a color wheel">
+
+</td>
+<td valign="top">
+
+### Hand it over
+Build **Touch pages** of big buttons and faders for a touchscreen, and open them on a **phone or tablet** in the browser. **Operator view** shows only those pages, full screen with no editing, for a volunteer or bar staff.
 
 </td>
 </tr>
@@ -95,12 +118,13 @@ The visualizer draws your stage in **2D** or **3D**: trusses, beams, gobos, haze
 
 ### And also
 
-- **Output:** Art-Net 4 (with ArtSync and RDM), sACN / E1.31 (multicast or unicast, priorities, sync), and Enttec DMX USB Pro interfaces and clones.
-- **Control from anything:** keyboard shortcuts you map yourself, MIDI controllers (Launchpad pads light up to match what they play), OSC (TouchOSC, Companion / Stream Deck, QLab), DMX input, Touch pages on a touchscreen, and a phone or tablet remote in the browser.
+- **Output:** Art-Net 4 (with ArtSync and RDM), sACN / E1.31 (multicast or unicast, priorities, sync), Enttec DMX USB Pro interfaces and clones, and plain Open DMX USB cables.
+- **Control from anything:** keyboard shortcuts you map yourself, MIDI controllers (Launchpad pads light up to match what they play), OSC (TouchOSC, Companion / Stream Deck, QLab), and DMX input.
 - **Built for live use:** a drift-corrected 40 Hz output loop, recovery copies of your show, backups on every save, a lock for show time, a Panic button, and an alert the moment output fails.
-- **Operator view:** your Touch pages full screen with big buttons and no editing, for a volunteer or bar staff.
+- **Easy to start:** a new computer starts with **Simple controls** and a checklist that leads to your first scene. **Full controls** show everything.
 - **Paperwork:** print the patch and cue lists, or save them as spreadsheets.
 - **Clock triggers:** start scenes at a time of day, or at sunrise and sunset.
+- **Accessible:** keyboard access, names for screen readers, large controls, and a high-contrast theme.
 - **Languages:** English, French, German, and Spanish.
 
 ## Learn it
@@ -117,8 +141,8 @@ Inside the app, **Help → Manual…** opens a short manual and **?** lists the 
 
 ## System requirements
 
-- Windows 10 or 11, 64-bit
-- A network card on the same network as your Art-Net or sACN nodes, or an Enttec DMX USB Pro (or clone)
+- Windows 10 or 11 (64-bit), or macOS 13 or later (Apple silicon or Intel)
+- A network card on the same network as your Art-Net or sACN nodes, or an Enttec DMX USB Pro (or clone) or Open DMX cable
 - For the 3D visualizer: a graphics card with WebGPU or WebGL 2 support (almost any from the last ten years)
 
 ## Feedback and bugs

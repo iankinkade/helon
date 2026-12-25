@@ -1,12 +1,12 @@
 # 15. Settings
 
-**••• → Edit → Settings…** opens the settings. **Ctrl+K** can also search for any setting by name.
+**☰ → Edit → Settings…** (Ctrl+,) opens the settings. On a Mac, **Settings…** (⌘,) is also in the Helon menu. **Ctrl+K** can also search for any setting by name.
 
 ![The Settings dialog](../docs/images/settings.png)
 
 The settings have five tabs: **General**, **Devices**, **MIDI / Audio / BPM**, **OSC**, and **Project**.
 
-Your output settings stay as they are when you open another show, so opening someone else's show doesn't change where your DMX goes.
+Most settings belong to this computer. The BPM source and the **Project** page are saved in the show. The Art-Net and sACN settings are saved in the show too, so check **Setup → Output** after you open someone else's show. A new show and the demo show keep the output settings you have.
 
 While the console is locked, the device, network, OSC, and project settings can't be changed.
 
@@ -18,7 +18,7 @@ While the console is locked, the device, network, OSC, and project settings can'
 - **Controls**: **Simple** shows the common controls and puts the rest in menus; **Full** shows them all. Only the screen changes: shows, shortcuts, and mappings work the same in both. **View → Simple controls** and **Full controls** switch too.
 - **Display ratio**: scales the whole interface, from 75% to 200%, for big or small screens.
 - **Large controls**: bigger buttons, sliders, tabs, and fields, easier to hit with a finger.
-- **Theme**: Dark, Dark sepia, Light, Sepia, High contrast, or Liquid glass.
+- **Theme**: Dark, Dark sepia, Light, Sepia, High contrast, or Liquid glass. If your computer is set to ask for more contrast, Helon starts in High contrast the first time.
 
 ### Scenes
 
@@ -41,7 +41,7 @@ Features that are off by default, to keep the console simple until you need them
 ### Network
 
 - **Remote instance name**: tells consoles apart on the network.
-- **Phone and tablet remote**: on/off, its **Port**, the address to open, and the **Access code**. **New code** makes a new random code; every connected phone must type it again. See [the phone remote](12-controllers-and-remotes.md#the-phone-and-tablet-remote).
+- **Phone and tablet remote**: on/off, its **Port**, the address to open, and the **Access code**. The code has 5 digits, or type your own (5 to 32 characters). **New code** makes a new random code; every connected phone must type it again. See [the phone remote](12-controllers-and-remotes.md#the-phone-and-tablet-remote).
 - The code is stored sealed with this computer's own key. If the computer can't seal it, the remote gets a new code each time Helon starts, and a note here says so.
 
 ### Startup
@@ -58,7 +58,7 @@ To start straight in operator view, open **View → Operator view…** and tick 
 
 ### Updates
 
-- **Check for updates automatically**. When it's on, a new version downloads in the background and installs when you quit Helon, never during a show.
+- **Check for updates automatically**. When it's on, a new version downloads in the background and installs when you quit Helon, never during a show. On a Mac, Helon tells you that a new version is out, and you download it yourself (see [Updates](01-getting-started.md#updates)).
 - **Check for Updates…** checks now. It is also in the **Help** menu.
 
 ## Devices
@@ -66,7 +66,7 @@ To start straight in operator view, open **View → Operator view…** and tick 
 Every output and input device:
 
 - **Art-Net nodes**, found by discovery or added with **Add ▾ → Art-Net node by IP address…**, with their ports and universes. You can also program a node's ports, name, and network settings.
-- **USB DMX interfaces**, with their output universe and DMX input. **Look for USB DMX interfaces** finds them by itself; **Add ▾ → USB DMX interface on a serial port…** adds one by hand.
+- **USB DMX interfaces**, with their output universe and DMX input. **Look for USB DMX interfaces** finds them by itself; **Add ▾ → USB DMX interface on a serial port…** adds one by hand. **Use as Open DMX** sets up an [Open DMX cable](03-output-and-hardware.md#open-dmx-cables).
 - **sACN output**: **Open Output settings** goes to its settings.
 - **DMX input** for Map DMX and Map Ports: **Art-Net input**, **sACN input** with its universes, and **Accept from** (which senders are heard).
 - **Active** switches a device off without forgetting it. **Refresh** looks for devices again.
@@ -76,6 +76,7 @@ See [Output and hardware](03-output-and-hardware.md).
 ## MIDI / Audio / BPM
 
 - **BPM source**: **Tap tempo**, **Audio sync** (beat detection), or **MIDI clock sync**. It is saved with the show. Ableton Link is shown but not built yet.
+- **Tap the tempo with the T key**: turn it off so a stray key can't change the tempo. **TAP** and mapped keys still work.
 - **Audio devices**: the **Input device** used for beat detection, audio levels, spectrum effects, and LTC.
   - **Input gain** raises a quiet line or microphone. Keep the level out of the red.
   - **Listen to**: low (kick and bass), mid (snare and vocals), or high (hi-hats).

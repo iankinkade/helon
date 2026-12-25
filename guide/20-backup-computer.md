@@ -19,7 +19,7 @@ How the lights pick between them depends on the protocol:
 
 ## What you need
 
-- Two Windows computers with the same version of Helon. Check **Help → About** on both.
+- Two computers with the same version of Helon. One can be Windows and the other a Mac. Check **Help → About** on both.
 - A network switch that both computers and your nodes plug into. Give each computer its own IP address on the lighting subnet. See [Output and hardware](03-output-and-hardware.md#network).
 - For automatic takeover: nodes or fixtures that **support sACN priority**. See [Does my node support it?](#does-my-node-support-it) below.
 
@@ -74,7 +74,7 @@ Pick one of these:
 - **Mirror the show**: press the same scenes, or **GO** on the same cues, on both computers as the show runs. The takeover is then hard to notice.
 - **A safe look**: keep a simple wash playing on the backup, so the stage is never dark. Then you run the rest of the show from the backup by hand.
 
-Keep the backup's **Grand Master** up and **BO** (blackout) off, or it takes over with a dark stage.
+Keep the backup's **Grand Master** up and **Blackout** off, or it takes over with a dark stage.
 
 ### Does my node support it?
 
@@ -119,8 +119,8 @@ On the **backup** computer:
 - [ ] **Send sACN** is on, **Priority** is **90**, **Source name** says it is the backup.
 - [ ] **Send Art-Net** is **off**, if you use Art-Net.
 - [ ] The right network is chosen in **Setup → Output → Advanced → Network**.
-- [ ] Grand Master up, **BO** off, and the backup is playing the look you want it to take over with.
-- [ ] Windows sleep and screen-off are turned off, and the laptop is plugged in.
+- [ ] Grand Master up, **Blackout** off, and the backup is playing the look you want it to take over with.
+- [ ] Sleep and screen-off are turned off in the computer's power settings, and the laptop is plugged in.
 
 Test the takeover:
 

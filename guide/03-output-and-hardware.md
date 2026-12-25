@@ -4,7 +4,7 @@ Helon sends DMX three ways, and you can use them all at once:
 
 - **Art-Net 4** over Ethernet, to Art-Net nodes and fixtures with a network port.
 - **sACN (ANSI E1.31)** over Ethernet, multicast or unicast.
-- **USB DMX interfaces** that use the **Enttec DMX USB Pro** protocol (the Pro itself and boxes that act like it). Plain "Open DMX" cables do not work.
+- **USB DMX interfaces**: the **Enttec DMX USB Pro** and boxes that act like it, and plain **Open DMX** cables (an FTDI chip with no processor).
 
 Output runs in its own engine process at a steady frame rate (40 Hz by default). A busy window, a dialog, or a crashed panel never stops the lights.
 
@@ -14,15 +14,15 @@ Output runs in its own engine process at a steady frame rate (40 Hz by default).
 
 ![The Output page](../docs/images/output.png)
 
-The top of the page has **Look for my box** and a card for each way out. Everything technical is under **Advanced**, further down. With Simple controls, **Advanced** starts closed: click it to open it.
+The top of the page has **Find interfaces** and a card for each way out. Everything technical is under **Advanced**, further down. With Simple controls, **Advanced** starts closed: click it to open it.
 
-### Look for my box
+### Find interfaces
 
-Press **Look for my box** when you don't know if Helon can see your DMX box. It looks at the networks again, asks the Art-Net nodes, and tries the USB ports. After a few seconds it lists what it **Found**, and what to check for each way that found nothing.
+Press **Find interfaces** when you don't know if Helon can see your DMX box. It looks at the networks again, asks the Art-Net nodes, and tries the USB ports. After a few seconds it lists what it **Found**, and what to check for each way that found nothing.
 
 If Art-Net or USB is off, it offers **Turn on Art-Net and look again** or **Turn on USB and look again**. If your computer has more than one network, it may offer **Choose the network**.
 
-sACN boxes never answer, so they never show up here. Use **Identify** and watch the lights instead.
+sACN boxes and Open DMX cables never answer, so they don't show up here. For sACN, use **Identify** and watch the lights. For a cable, see [Open DMX cables](#open-dmx-cables).
 
 ### The output cards
 
@@ -32,7 +32,7 @@ Each card has a switch:
 - **sACN**: **Send sACN**. Off for a new show.
 - **USB**: **Send over USB**. On for a new show. See [USB DMX interfaces](#usb-dmx-interfaces).
 
-Under the switch, the card says how it is doing. For example, **Connected:** and the names of the Art-Net nodes that answer, **Not answering:** for nodes that stopped, or **Sending to every sACN box on the network**.
+Under the switch, the card says how it is doing. For example, **Connected:** and the names of the Art-Net nodes that answer, **Sending, but no box has answered yet**, **Not answering:** for nodes that stopped, or **Sending to every sACN box on the network**.
 
 When a card is on and lights are patched, its **Identify** button blinks the lights on one universe, and the rest of the rig goes dark. With more than one universe, pick the universe first. Press **Stop identify** when you are done.
 
@@ -51,7 +51,7 @@ These are under **Advanced** on **Setup → Output**.
 
 ### Network
 
-**Network interface** picks the network card that Art-Net and sACN send on. **Automatic** works when you have one wired network. With Wi-Fi and Ethernet both connected, pick the card your lighting network is on. **Rescan** finds cards you plugged in after Helon started.
+**Network interface** picks the network card that Art-Net and sACN send on. **Automatic** works when you have one wired network. It uses a VPN or a virtual machine's network only when there is no other. With Wi-Fi and Ethernet both connected, pick the card your lighting network is on. **Rescan** finds cards you plugged in after Helon started.
 
 Helon notices within a few seconds when a network is plugged in, unplugged, or gets a new address. On **Automatic**, it stays on a network where nodes answer, or while sACN is on. To move to a new network, choose it here.
 
@@ -65,7 +65,7 @@ Turn Art-Net on or off with **Send Art-Net** on its card.
   - **Auto (unicast > 15)**: broadcasts while few universes are used. Above the threshold, each universe goes by unicast only to the nodes that asked for it. This is the best choice for most rigs.
   - **Broadcast**: every universe goes to the whole subnet. Simple, but heavy on big rigs and Wi-Fi.
   - **Unicast**: only to the nodes that answer ArtPoll, plus any **Unicast targets** you type in (one IP address per line). Use targets for a node on another subnet or one that doesn't answer discovery.
-- **Universe 1 = port address**: Helon counts universes from 1. Art-Net counts port addresses from 0, so by default Helon's universe 1 is Art-Net port address 0 (Net 0, Sub-Net 0, Universe 0). Change the offset if your nodes count differently.
+- **Universe 1 = port address**: Helon counts universes from 1. Art-Net counts port addresses from 0, so by default Helon's universe 1 is Art-Net port address 0 (Net 0, Sub-Net 0, Universe 0). Change the offset if your nodes count differently. Art-Net port addresses end at 127:15:15. A universe past that is not sent over Art-Net (sACN still sends it), and the page says so.
 - **Keep-alive (ms)**: a universe that doesn't change is still sent at this interval, so receivers don't time out.
 - **Send ArtSync each frame (multi-universe)**: tells nodes to update every universe at the same moment. Leave it on for multi-universe rigs, if your nodes support it.
 - **Take nodes outside this subnet**: off by default. With it off, a stray or forged node on another network cannot receive your DMX.
@@ -94,9 +94,19 @@ Use the **USB** card on **Setup → Output**:
 3. The interface shows on the card. Tick it to use it.
 4. Type the **Universe** it should send. Leave the box empty to stop its output.
 
-The card then says **Sending universe 1** (or the universe you chose). Other messages tell you what is wrong, for example **Not plugged in** or **Plugged in, output off: enter a universe**. If a port **is in use by another program**, close that program (or its driver utility). Helon keeps trying and picks the interface up once it is free.
+The card then says **Sending universe 1** (or the universe you chose). Other messages tell you what is wrong, for example **Not plugged in** or **Plugged in, output off: enter a universe**. If a port **is in use by another program**, close that program (or its driver utility). Helon keeps trying and picks the interface up once it is free. An interface that hangs during a show is reported and opened again.
 
-**More USB settings…** opens **Edit → Settings… → Devices**. There, **Look for USB DMX interfaces** makes Helon check the serial ports every couple of seconds. For a box that Helon does not recognize, use **Add ▾ → USB DMX interface on a serial port…** and type its port, for example `COM5`.
+**More USB settings…** opens **Edit → Settings… → Devices**. There, **Look for USB DMX interfaces** makes Helon check the serial ports every couple of seconds. For a box that Helon does not recognize, use **Add ▾ → USB DMX interface on a serial port…** and type its port, for example `COM5` on Windows or `/dev/tty.usbserial-…` on a Mac.
+
+### Open DMX cables
+
+An Open DMX cable can't answer when Helon looks for it, so you pick it once:
+
+1. Plug in the cable and turn on **Send over USB**.
+2. On the USB card, press **Use as Open DMX** next to its port. Helon remembers it.
+3. Type the **Universe** it should send.
+
+The computer makes the DMX signal for these cables, so lights can flicker when the computer is very busy. They only send: no DMX input. For important shows, use a DMX USB Pro or a network box.
 
 ## Devices and universes
 
@@ -138,18 +148,18 @@ If output fails during a show, a **red square with a warning sign** appears in t
 
 - An Art-Net node stopped answering.
 - A USB DMX interface was unplugged or reports an error.
-- Sending to the network is failing (check the cable and the network interface).
+- Sending to the network is failing (check the cable and the network interface). On a Mac, also check **System Settings → Privacy & Security → Local Network**.
 - A scene or light has an error. It holds its last look while everything else plays on.
 - The output loop is stalling: fewer frames a second than the target.
 - The engine is not running.
 
 The alert goes away by itself once the problem is fixed. A node or interface you no longer use can be switched off with **Active** in **Edit → Settings… → Devices** so it does not raise the alert.
 
-If every way out is off, or there is no network for Art-Net and sACN, the status bar shows **⚠ No output** instead. Click it to open **Setup → Output**.
+If every way out is off, or there is no network for Art-Net and sACN, the status bar shows **No output** instead. Click it to open **Setup → Output**.
 
 ## Before a show
 
-- Check that the status bar shows no **⚠ No output**, no alert, and no **Raw levels** button you did not mean to leave on. With Full controls, the status bar also shows the frame rate; with Simple controls it shows only when output is slow, and **…** shows the details.
+- Check the status bar. It should not show **No output**, an alert, or a **Raw levels** button you did not mean to leave on. With Full controls, the status bar also shows the frame rate; with Simple controls it shows only when output is slow, and **…** shows the details.
 - Run **Identify** or **Channel Check** on each universe.
-- Make sure **Windows sleep** is off. Helon already stops Windows from suspending its timers and network while it runs.
+- Plug the laptop in. While Helon runs, it stops the computer from suspending its timers and network, and the screen stays on while scenes play. Closing the lid can still put a laptop to sleep.
 - **Lock** the show (**Edit → Lock**, or **Ctrl+L**) so a stray click can't change it. Lock has no password: **Ctrl+L** unlocks it again.

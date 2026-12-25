@@ -2,15 +2,13 @@
 
 This walk-through takes about 15 minutes. You patch four RGB pars, send them DMX, make two looks and an effect, and save the show. If you have no lights connected, you can still follow along: the 2D layout and the [visualizer](13-visualizer.md) show what the lights would do.
 
-The getting-started checklist under the top bar follows the same steps. **Show me** on it points at the control for each one.
+The getting-started checklist under the top bar follows the same steps. Click a step to go to its page, and press **Locate** to see its control.
 
 ## 1. Start a new show
 
-**••• → File → New** (Ctrl+N). If the current show has unsaved changes, Helon asks whether to save them first.
+**☰ → File → New** (Ctrl+N). If the current show has unsaved changes, Helon asks whether to save them first. The new show opens on **Setup → Patch**.
 
 ## 2. Patch your fixtures
-
-Go to **Setup → Patch**.
 
 ![The patch page](../docs/images/setup-patch.png)
 
@@ -28,7 +26,7 @@ Set the matching start address and mode on each real fixture. With 3-channel RGB
 
 ### Shortcut: the starter show
 
-Once your lights are patched, Helon can make a first show for them in one click. Press **Starter show** in the toolbar above the patch grid. You can also use **••• → Tools → Make starter show**, or **Make starter show** in the empty scene bank of a show with no scenes yet.
+Once your lights are patched, Helon can make a first show for them in one click. Press **Starter show** in the toolbar above the patch grid. You can also use **☰ → Tools → Make starter show**, or **Make starter show** in the empty scene bank of a show with no scenes yet.
 
 Helon then opens **Control** on a new **Starter** bank, with:
 
@@ -47,17 +45,18 @@ You can use the starter show and still follow the rest of this chapter to make y
 ## 3. Turn on output
 
 Go to **Setup → Output**.
+
 - **Art-Net** (most network DMX nodes): turn on **Send Art-Net** on its card at the top of the page.
 - **sACN / E1.31**: turn on **Send sACN** on its card. See [The output cards](03-output-and-hardware.md#the-output-cards).
-- **USB interface** (Enttec DMX USB Pro or a clone): turn on **Send over USB** on its card. See [USB DMX interfaces](03-output-and-hardware.md#usb-dmx-interfaces).
+- **USB interface** (Enttec DMX USB Pro, a clone, or an Open DMX cable): turn on **Send over USB** on its card. See [USB DMX interfaces](03-output-and-hardware.md#usb-dmx-interfaces).
 
-Not sure what you have? Press **Look for my box**: it searches the network and USB and says what to check.
+Not sure what you have? Press **Find interfaces**: it searches the network and USB and says what to check.
 
 If your computer has more than one network card, open **Advanced** on that page and set **Network interface** to the one that is connected to your lighting network. The status bar no longer shows **No output** once output is running. Full details are in [Output and hardware](03-output-and-hardware.md).
 
 ## 4. Make a group
 
-In the dock at the bottom, the **Groups** bar shows **All**. Select your four fixtures: drag a box around them on the layout, press **Select all 4** at the end of the groups bar, or press Ctrl+A with the layout focused. Then click **+** after the group tabs: it makes a new group from the selected fixtures. Right-click the new tab (or click its **…**) to rename it, for example to `Pars`.
+In the dock at the bottom, the **Groups** bar shows **All**. Select your four fixtures: drag a box around them on the layout, press **Select all** at the end of the groups bar, or press Ctrl+A with the layout focused. Then click **+** after the group tabs: it makes a new group from the selected fixtures. Right-click the new tab (or click its **…**) to rename it, for example to `Pars`.
 
 Clicking a group tab shows that group's own layout. Drag the tiles so they match where the lights hang. Effects use these positions.
 
@@ -75,11 +74,11 @@ The lights change at once, because the programmer is **LIVE**: it plays on top o
 
 ## 6. Save it as a scene
 
-Press **Save…** at the top of the programmer. (In Full controls, **+** in the scene bank's toolbar does the same. In Simple controls, it is **+ New scene ▾ → From the look you set**.) Type a name, for example `Blue wash`, and press **Save** (or Enter). A new tile appears in the scene bank.
+Press **Save…** at the top of the programmer. (**+ New scene** in the scene bank does the same. In Full controls, that button is **+**.) Type a name, for example `Blue wash`, and press **Save** (or Enter). A new tile appears in the scene bank.
 
-The programmer still holds the lights after you save, so the message after saving offers **Let the scene take over**. Or clear the programmer yourself: **Clear all** at the top of the programmer. The stage goes dark again, because nothing is playing.
+Saving empties the programmer, so you can start on the next look. The stage goes dark again, because nothing is playing. Press **Play it** on the message that shows after you save, or click the **Blue wash** tile.
 
-Click the **Blue wash** tile to play it. Click it again to stop it. To rename a scene later, select its tile and press **Ctrl+R**, or right-click it and pick **Rename**.
+Click the tile again to stop it. To rename a scene later, select its tile and press **F2**, or right-click it and pick **Rename**.
 
 ## 7. Add an effect
 
@@ -92,7 +91,7 @@ Effects follow the BPM. Press **TAP** a few times on the beat to set it.
 
 ## 8. Save
 
-**••• → File → Save** (Ctrl+S). Pick a folder and a name. A show is a single `.lshow` file. Helon also keeps a recovery copy while you work, and a backup of the previous version each time you save. See [Shows, files, and safety](14-shows-and-files.md).
+**☰ → File → Save** (Ctrl+S). Pick a folder and a name. A show is a single `.lshow` file. Helon also keeps a recovery copy while you work, and a backup of the previous version each time you save. See [Shows, files, and safety](14-shows-and-files.md).
 
 ## Where to go next
 

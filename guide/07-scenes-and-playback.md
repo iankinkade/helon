@@ -14,7 +14,7 @@ Above the tiles are the **bank tabs** (see [Banks](#banks)), with a **▾** at t
 - **Filter scenes**: type to show only matching scenes. **Enter** fires the first match, and **Esc** clears the filter.
 - **Stop all**: stops every running scene at once, with no fades.
 
-In **Simple** controls (the start on a new computer), **+** is **+ New scene ▾**, which makes every kind of scene, and **…** holds the Autopilot settings and **Scenes in their own window**. **View → Full controls** shows everything.
+In **Simple** controls (the start on a new computer), all of this sits in one row with the bank tabs. **+** is **+ New scene**, which saves the look you set, and its **▾** has every other kind of scene. **⋯** holds the Autopilot settings, the bank menu, and **Scenes in their own window**. The filter box shows when a bank has 13 or more scenes. **View → Full controls** shows everything.
 
 Hover over a tile to see what it is. **Right-click** a tile, or click the **…** in its corner, for everything you can do with it.
 
@@ -25,7 +25,7 @@ Hover over a tile to see what it is. **Right-click** a tile, or click the **…*
 | Click | Play or stop (per the trigger mode) |
 | Right-click, or **…** on the tile | The scene menu |
 | **Del** | Delete the selected scene (Undo brings it back) |
-| **Ctrl+R** | Rename |
+| **F2** or **Ctrl+R** | Rename |
 | **Ctrl+D** | Duplicate |
 | **Ctrl+E** | Edit (opens the programmer in EDIT, or the timeline or cue list editor) |
 | **Ctrl+B** | Edit blind |
@@ -56,13 +56,13 @@ A show can have many **banks**, like pages of scenes. Each bank is a **colored t
 - Deleting a bank deletes the scenes that are only on that bank (Undo brings them back).
 - Banks can be switched from a key or a MIDI pad (see [Controllers and remotes](12-controllers-and-remotes.md)).
 
-The **▾** at the end of the tabs opens the bank menu:
+The **▾** at the end of the tabs (**⋯** in Simple controls) opens the bank menu:
 
 - **One bank at a time** (tabs) or **All banks side by side** (a column for every bank). Each column has its own pause, previous step, next step, and **+**, and tiles drag between columns. A column's transport works on its selected scene, or else on its scene that started last.
 - **Tile size**: Small, Medium, or Large.
 - **New bank…**, and the same edits as the tab's right-click menu for the bank shown.
 
-**Tools → Make starter show** (or **Make starter show** on an empty bank) builds a **Starter** bank of washes, chases, and moves from your patch, and a **Starter** Touch page with a button for each. It is one step to undo. See [the starter show](02-first-show.md#shortcut-the-starter-show).
+**Tools → Make starter show** (or **Make starter show** on an empty bank; in a show with no lights, the bank has **Add lights** instead) builds a **Starter** bank of washes, chases, and moves from your patch, and a **Starter** Touch page with a button for each. It is one step to undo. See [the starter show](02-first-show.md#shortcut-the-starter-show).
 
 ## Kinds of scene
 
@@ -110,7 +110,7 @@ Select a tile to see its settings under the bank:
 
 Double-click a knob to reset it.
 
-In **Simple** controls, In, Out, and Priority are inside **Timing & playback ▾** instead of on the bar.
+In **Simple** controls, In, Out, Priority, Phase, and Size are inside **Timing & playback ▾** instead of on the bar.
 
 ### Playback options
 
@@ -150,6 +150,8 @@ Every playing scene and the programmer are **merged** each frame:
 ## The mixer
 
 The **Mixer** tab, on the right next to Programmer and FX, has a **strip for All and one for each group**:
+
+![The Mixer tab with Color and strobe folded out](../docs/images/mixer.png)
 
 - A **group master** fader that scales the group's intensity.
 - **Full**: latches the group at full (press again to let go).
@@ -195,13 +197,13 @@ With **Morph** on, the fader plays A and B **itself**, including their steps, ti
 
 Older versions called these GM, BO, Rate, FRZ, and GO. Their tooltips still use the old names.
 
-In **Simple** controls, **Performance ▾** holds Freeze, FX speed and size, and Beat GO.
+In **Simple** controls, **Performance ▾** holds Freeze, FX speed and size, Beat GO, and Listen to music.
 
 ## Tempo
 
 The show tempo drives effects and beat-timed steps. Set where it comes from in **Edit → Settings → MIDI / Audio / BPM**. **Listen to music**, beside **TAP**, opens that page.
 
-- **Tap**: the **TAP** button or the **T** key. You can also type a BPM.
+- **Tap**: the **TAP** button or the **T** key. **Tap the tempo with the T key**, on the same page, turns the key off. You can also type a BPM.
 - **Audio**: beat detection on an audio input (a line in or a microphone).
 - **MIDI clock**: from a DJ mixer, a DAW, or a drum machine. The settings page has a monitor showing the incoming clock.
 

@@ -4,6 +4,8 @@ This guide is for anyone who runs lights with Helon. That includes a band's ligh
 
 ![Helon's Control workspace with the 3D visualizer](../docs/images/hero.png)
 
+The guide matches Helon **1.5.1**, on Windows and macOS. It names the Windows keys. On a Mac, see [Keys on a Mac](16-keyboard-shortcuts.md#keys-on-a-mac).
+
 ## Start here
 
 1. [Getting started](01-getting-started.md): install, update, the demo show, and a tour of the window

@@ -10,7 +10,7 @@ body:
     attributes:
       label: Helon version
       description: Help → About shows it.
-      placeholder: "1.2.0"
+      placeholder: "1.5.1"
     validations:
       required: true
   - type: textarea
@@ -32,7 +32,7 @@ body:
     id: setup
     attributes:
       label: Your setup
-      description: Windows version, output (Art-Net / sACN / USB interface and model), controllers, number of universes.
+      description: Windows or macOS version, output (Art-Net / sACN / USB interface and model), controllers, number of universes.
   - type: textarea
     id: crash
     attributes:

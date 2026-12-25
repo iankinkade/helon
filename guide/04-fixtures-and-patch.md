@@ -15,6 +15,7 @@ The **Import a fixture** card reads:
 - **GDTF** (`.gdtf`), from [gdtf-share.com](https://gdtf-share.com) or the maker's website.
 - **QLC+ fixtures** (`.qxf`).
 - **Open Fixture Library JSON**, from [open-fixture-library.org](https://open-fixture-library.org).
+- **Helon's own fixture files** (`.json`), to copy a light you made to another computer. They are in the `fixtures` folder of [Helon's data folder](14-shows-and-files.md#where-helon-keeps-things).
 
 1. Press **Choose file…** and pick the file.
 2. For an Open Fixture Library file, type the **Manufacturer** (the file doesn't say).
@@ -46,7 +47,7 @@ The online library only reads the collections' public files, and it sends nothin
 
 - **Manufacturer**, **model**, and **category** (Par, Wash, Spot, Beam, Bar, Pixel, and so on). Smart groups can pick fixtures by category.
 - One or more **modes**. Each mode is a list of channels.
-- For each channel, its **attribute** (intensity, red, pan, gobo wheel, shutter…) and whether it is 8- or 16-bit (coarse and fine).
+- For each channel, its **attribute** (intensity, red, pan, gobo wheel, shutter…) and whether it is 8-, 16-, or 24-bit (coarse and fine). A fine channel can also be a slot of its own, such as **Pan fine** or **Tilt fine**.
 - **Ranges** for channels that do different things at different values, like a gobo wheel or a shutter with strobe ranges. Wheel slots can have a **color** (or a split between two colors) and a **picture** for gobos (PNG, JPEG, WebP, or SVG, stored at 64×64).
 - Physical details used by the visualizer: **pan and tilt range in degrees** and **beam angle** (one number, or narrow-wide for a zoom, like `10-40`).
 - **Cells**: for multi-cell fixtures (LED bars, matrices), how many cells there are and the channels of each.
@@ -60,7 +61,7 @@ Built-in profiles are read-only, so they have no **Edit** button. Use **Duplicat
 No manual and no profile? **Find channels…** on the Fixture profiles page walks you through it:
 
 1. Set the fixture to the mode with the most channels you want, and give it an address. Type the same universe, address, and number of channels in Helon.
-2. Helon raises one channel at a time. You say what each channel does (dimmer, red, pan…), or **Nothing**.
+2. Helon raises one channel at a time. You say what each channel does (dimmer, red, pan…), or **Nothing**. A move so small you barely see it is **Pan fine** or **Tilt fine**. Other fine channels, such as Dimmer fine, are under **Other…**.
 3. **Hold while testing the others** keeps a channel up, for example a dimmer or shutter that must be open before you can see colors.
 4. At the end, **Make profile** opens the new profile in the editor, so you can check it and save it.
 
@@ -115,7 +116,7 @@ On the grid:
 
 - Click a fixture to select it. **Ctrl+click** adds to the selection in order. The order you select in is kept, and it drives groups, fans and effects. In the list, **Shift+click** selects a range.
 - Drag a fixture to change its address. Dragging a selected fixture moves all the selected fixtures in that universe. Drag on empty space to box-select.
-- **Delete** removes the selection (Helon asks first). **Ctrl+A** selects all, **Ctrl+C / Ctrl+V** copy and paste fixtures, **Ctrl+D** duplicates, and **Ctrl+R** renames.
+- **Delete** removes the selection (Helon asks first). **Ctrl+A** selects all, **Ctrl+C / Ctrl+V** copy and paste fixtures, **Ctrl+D** duplicates, and **F2** renames.
 - Right-click a fixture for more: copy and paste, **Edit profile…**, **Add to group**, **Remove from group**, **Create new group**, **Select** (all of this type, all in this universe, a group), **Flash**, **Color test**, **Identify**, **Park**, and more.
 - Right-click an empty cell for **Patch … here** and **Set as start address**.
 

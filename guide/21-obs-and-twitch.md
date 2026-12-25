@@ -92,7 +92,7 @@ The chat look stays on until you change scenes in OBS, or play another look. To 
 - **Use cooldowns.** Twitch reward cooldowns stop a group of viewers from flicking your lights every second. If you use chat commands instead of rewards, set a cooldown in your bot too.
 - **No strobe or fast flashing in chat looks.** Fast flashes can cause seizures in people with photosensitive epilepsy, both in the room and watching the stream. Keep chat looks slow: no **Strobe**, no fast chases, and nothing that flashes more than about three times a second.
 - **Keep Helon's OSC port off the internet.** The bot and Helon talk on your own computer. Twitch never connects to Helon directly.
-- **Keep a way out.** Know where **BO** (blackout) and **Panic** are, or map them to a key ([Controllers and remotes](12-controllers-and-remotes.md#keyboard)). You can also pause or turn off the reward on Twitch at any time.
+- **Keep a way out.** Know where **Blackout** and **Panic** are, or map them to a key ([Controllers and remotes](12-controllers-and-remotes.md#keyboard)). You can also pause or turn off the reward on Twitch at any time.
 
 ## Other tools
 
@@ -126,6 +126,6 @@ Any tool that can send an OSC message over UDP works. Point it at the Helon comp
 
 **Chat looks keep fighting my OBS looks.**
 
-- Both use Solo scenes, so the last one wins. That's normal. If a chat look should play on top instead, set it to **Toggle** and give it a higher **Prio**, and make it end by itself (Step 4).
+- Both use Solo scenes, so the last one wins. That's normal. If a chat look should play on top instead, set it to **Toggle** and give it a higher **Priority**, and make it end by itself (Step 4).
 
 [← Back to the contents](README.md)

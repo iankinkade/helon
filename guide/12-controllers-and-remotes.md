@@ -4,7 +4,7 @@ Almost anything in Helon can be played from outside the mouse: keyboard keys, MI
 
 ## Mapping: the common pattern
 
-The **Controller mapping** menu (in the **⋯** menu at the top left) has six modes: **Map Keyboard** (Ctrl+Shift+K), **Map MIDI** (Ctrl+Shift+M), **Map Touch** (Ctrl+Shift+T), **Map DMX** (Ctrl+Shift+D), **Map Ports** (Ctrl+Shift+P), and **Map OSC** (Ctrl+Shift+O). The top bar also has buttons for Map Keyboard, Map MIDI, and Map Touch. With Simple controls, it has one **Map ▾** menu instead. They all work the same way:
+The **Controller mapping** menu (in the **☰** menu at the top left) has six modes: **Map Keyboard** (Ctrl+Shift+K), **Map MIDI** (Ctrl+Shift+M), **Map Touch** (Ctrl+Shift+T), **Map DMX** (Ctrl+Shift+D), **Map Ports** (Ctrl+Shift+P), and **Map OSC** (Ctrl+Shift+O). With Full controls, the top bar also has buttons for Map Keyboard, Map MIDI, and Map Touch. They all work the same way:
 
 1. Turn the mode on. A banner shows across the window.
 2. **Click** what you want to control: a scene tile, a preset, a transport button, a mixer button or strip, Blackout, Panic, the Grand Master… Or use **Choose action…** for actions with no button, like **Next bank** or a cue list's GO.
@@ -47,12 +47,16 @@ MIDI clock can set the show tempo, and MTC can drive a timeline. See [Tempo](07-
 
 The **Touch** workspace holds pages of big buttons and faders for a touchscreen: scenes, presets, the mixer, the masters, cue list GO buttons, the A/B crossfader, tempo and FX controls, an **XY pad** for pan and tilt, and a **Color wheel**.
 
+![The demo show's Touch page](../docs/images/touch.png)
+
 1. Go to **Touch** and press **Create a page**.
 2. Add controls:
    - **Alt+click** a scene tile in Control to add it to the current page, or
    - **Controller mapping → Map Touch** (Ctrl+Shift+T), then click scene tiles, presets, transport and mixer buttons, Blackout, or Panic. Click a mixer strip to add its level fader, or
    - press **Edit** above the page to arrange it: click an empty cell to add a control, drag to move, and drag the corner to resize. Press **Done** when you finish.
 3. Add, rename, reorder, and delete pages from the page bar.
+
+Touch pages also work from the keyboard: Tab to a control, and use Enter, Space, or the arrow keys. **Flash** lasts as long as you hold the key. While you edit, Enter opens a control's settings, the arrow keys move it, Shift+arrow resizes it, and Delete removes it.
 
 Touch pages are saved with the show. **Edit → Settings → General → Lock Edit Mode** stops the pages from being changed. **Open Touch mode in full screen**, in the same place, goes full screen while the Touch workspace is shown.
 
@@ -64,8 +68,10 @@ The **Touch window** button in the top bar opens the current Touch page **in its
 
 Operator view is for a volunteer, bar staff, or anyone who should only press the show's buttons. It shows your Touch pages full screen, with big buttons and faders, and nothing else: no menus, no Setup, no settings, no editing.
 
+![Operator view with the demo show's Touch page](../docs/images/operator-view.png)
+
 1. Make at least one Touch page first.
-2. Open **••• → View → Operator view…**, or press **Operator view** at the top of the Touch page.
+2. Open **☰ → View → Operator view…**, or press **Operator view** at the top of the Touch page.
 3. If the show has more than one Touch page, tick the **Pages to show**. Several pages show as big tabs at the top.
 4. Tick **Start in operator view when Helon opens on this computer** if Helon should open straight into it next time. This is for this computer only, and it remembers the pages you picked.
 5. Press **Start operator view**.
@@ -89,12 +95,12 @@ Operator view prevents accidents. It is **not a security lock**: there is no PIN
 Phones and tablets on the same network can open your Touch pages in their browser. No app is needed.
 
 1. **Edit → Settings → General → Network → Phone and tablet remote**: turn it on. **Use a phone or tablet** at the top of the Touch page opens these settings too.
-2. Helon shows the **address** to open, and an **access code**, which is made for you when you turn it on. You can set your own of at least 6 characters.
+2. Helon shows the **address** to open, and an **access code** of 5 digits, which is made for you when you turn it on. You can type your own, from 5 to 32 characters. A longer one is safer.
 3. Open the address on the phone and type the code.
 
 - Remotes show the Touch pages and can play them, but can't edit the show.
 - On a phone, upright or sideways, the page reflows into rows of big buttons and scrolls when it runs long. Swipe anywhere to scroll, even over buttons: a tap plays a button when you lift your finger, and holding one presses it (for Flash). Faders, pads, and wheels still take the touch, so start a scroll on a button or a gap.
-- **New code** makes a new random code and disconnects every phone.
+- **New code** makes a new random code and disconnects every phone. A code from an older version stays until you press it.
 - Too many wrong codes make that phone wait.
 - The remote uses plain HTTP, so **use a network only your crew joins**, not venue or guest Wi-Fi.
 - **Remote instance name** tells consoles apart when there is more than one on the network.
@@ -108,7 +114,7 @@ Helon understands OSC from TouchOSC, Bitfocus Companion (Stream Deck), Open Stag
 3. Or use **Map OSC** (Ctrl+Shift+O): click a control, then send any address from your controller. You can also press **Type address…** and type it.
 4. **OSC output** with **Send OSC feedback** sends values back, so buttons light and faders move.
 
-**Security:** OSC has no password. Fill in **Accept from** with your controllers' addresses or a range (`192.168.1.20, 10.0.0.0/24`), and set **Listen on** to the show network's card.
+**Security:** OSC has no password. Fill in **Accept from** with your controllers' addresses or a range (`192.168.1.20, 10.0.0.0/24`), and set **Listen on** to the show network's card. A flood of messages, or a message far bigger than any real one, is dropped.
 
 ## DMX input
 

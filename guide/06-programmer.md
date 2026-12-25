@@ -17,7 +17,7 @@ The two buttons at the top left of the panel set what the programmer works on:
 
 ## Selecting fixtures
 
-Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-layout) or on the patch grid. Double-click a group tab to select it in group order, or use **Select all N** at the end of the groups bar. **The order you select in matters**: fans, Shape curves, and effects follow it.
+Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-layout) or on the patch grid. Double-click a group tab to select it in group order, or use **Select all** at the end of the groups bar. **The order you select in matters**: fans, Shape curves, and effects follow it.
 
 ## The toolbar
 
@@ -27,14 +27,14 @@ Select fixtures on the [2D layout](05-groups-and-layouts.md#selecting-on-the-lay
 | **Save… ▾** → **Update "*name*"** | Saves the programmer into the selected scene, replacing its current step. |
 | **Save… ▾** → **Snapshot** | Records **everything on stage now**, from scenes and the programmer, as a new scene. |
 | **Clear all** | Releases every programmer value. In EDIT, it empties the scene being edited (Undo brings it back). |
-| **Clear all ▾** → **Clear selected** | Releases the selected fixtures' values. |
+| **Clear all ▾** → **Clear selected** | Releases the selected fixtures' values **on the page you are on** (Dimmer, Color, Position…). On Fader and Shape, it clears every page. Effects stay. |
 | **Clear all ▾** → **Reset all** / **Reset selected** | Puts the fixtures back to their default values, instead of letting go of them. |
 | **Highlight** | Shows the selected fixtures in open white at full, so you can find them. |
 | **Blind** | Edits without changing the stage. |
 
 With Simple controls, **Highlight**, **Blind**, and **Fan** are in the **Tools ▾** menu.
 
-After a save, the message offers **Let the scene take over**: the scene starts and the programmer lets go. Otherwise the programmer keeps holding the lights. In EDIT, Save is off: every change is already saved.
+**Saving empties the programmer**, effects too, so you can start the next scene. The lights then show what the scenes do. Press **Play it** on the message after a save to start the new scene. **Undo** takes the scene back and brings the look with it. Cue lists keep the look, because the next cue builds on it. In EDIT, Save is off: every change is already saved.
 
 The **Programmer: N fixtures** button in the status bar shows how many lights the programmer holds. Click it to save them as a scene or release them. **Undo** (Ctrl+Z) also takes back programmer changes (the last 50).
 
@@ -55,7 +55,7 @@ Each page shows a **strip** for each channel, in a column for each fixture type.
 
 ### Strips
 
-- Drag a fader. Hold **Shift** for fine steps, or use the mouse wheel. The small knob under it moves in single steps.
+- Drag a fader. Hold **Shift** for fine steps, or use the mouse wheel or a trackpad. The small knob under it moves in single steps.
 - Click the number to type a value: a raw value (0–255, or 0–65535 for 16-bit channels) or a percentage like `50%`.
 - **OFF** sets the channel to zero.
 - **Double-click** the fader to release the value, so the channel goes back to what the scenes under it say.
@@ -104,7 +104,7 @@ The **Shape** page spreads a look across the selection, from the first fixture t
 
 ![The Shape page](../docs/images/programmer-shape.png)
 
-- **Channel**: pick a channel and drag a curve. Each dot is a fixture. Click empty space to add a point, and right-click a point to remove it. Presets: **Ramp up**, **Ramp down**, **V shape**, **Arch**, **Wave**, **Every other**, **Random**, and **Flat**. **Low %** and **High %** set the range. **Clear points** starts again from a ramp.
+- **Channel**: pick a channel and drag a curve. Each dot is a fixture. Click empty space to add a point, and right-click a point to remove it. From the keyboard, Tab to a point: the arrow keys move it, Enter adds one after it, and Delete removes it. Presets: **Ramp up**, **Ramp down**, **V shape**, **Arch**, **Wave**, **Every other**, **Random**, and **Flat**. **Low %** and **High %** set the range. **Clear points** starts again from a ramp.
 - **Color**: a gradient of two or more colors across the fixtures.
 - **Pan + tilt**: drag a line's two ends and its middle on the pad. The heads spread along it, and pulling the middle off the line makes an arc.
 - **Order** (pick order or a layout order) and **Direction** (**Forward**, **Reverse**, or **Center out**) set which fixture is first.
@@ -118,7 +118,7 @@ A **preset** stores the values of one kind (color, position, beam…) for the se
 
 - **+ Preset** records one from the selected fixtures' programmer values.
 - **Click** a preset to apply it to the selection.
-- **Right-click** for **Apply to selection**, **Add to Touch view**, **Update from programmer** (replace), **Merge from programmer** (add fixtures), **Rename…**, and **Delete…**.
+- **Right-click** for **Apply to selection**, **Add to Touch view**, **Update from programmer** (replace), **Merge from programmer** (add fixtures), **Rename…** (F2), and **Delete…**.
 
 Scenes that use a preset follow it. When you update a preset, every scene using it changes too. Deleting a preset leaves its scenes with its current values.
 

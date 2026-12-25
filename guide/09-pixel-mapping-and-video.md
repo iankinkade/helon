@@ -11,7 +11,7 @@ There are two kinds:
 
 1. Patch your pixel fixtures. Use the [matrix and strip builder](04-fixtures-and-patch.md#matrices-and-strips) for LED panels and bars.
 2. Arrange them on a group's layout the way they hang. The mapping uses the layout to place the pixels.
-3. Select the fixtures, then in the bank's **New scene** column press **Color pixel map** or **Pixel map**. With Simple controls, use the **+ New scene ▾** menu instead.
+3. Select the fixtures, then in the bank's **New scene** column press **Color pixel map** or **Pixel map**. With Simple controls, use the **▾** beside **+ New scene** instead.
 4. Give the scene a name and press **Create**. Its tile appears in the bank. Click it to start it.
 5. To tune it, press **Edit…** in its settings bar under the bank. This opens the effect in the FX tab.
 
@@ -62,7 +62,10 @@ Supported formats include MP4, WebM, MOV, and MKV.
 
 - It is found again **by name**, so a program opened again next time still works.
 - If its window is closed, the map goes dark, and Helon looks for it again every few seconds.
+- Keep part of the window in view. A browser stops drawing a window that is fully covered, and the map then holds the last picture.
 - Only the screen or window you picked is captured, and never audio.
+- **Shows from someone else** can't capture your screen by themselves. For a source you did not pick on this computer, Helon asks first, and remembers your answer on this computer only.
+- **On a Mac**, Helon needs permission: **System Settings → Privacy & Security → Screen Recording**. The picker says so and opens that page. Quit Helon and open it again after you turn it on. A window set to stay on top of all others is not in the list: choose the whole screen instead.
 
 ### Fit
 

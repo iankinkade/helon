@@ -7,11 +7,11 @@ A **Super Scene** is a timeline. It places scenes as **blocks** on **tracks**, i
 ## Making a timeline
 
 1. Start the scenes you want in it.
-2. Press **Super Scene** in the bank's **New scene** column (with simple controls: **+ New scene ▾** → **Super Scene**). Give it a name and press **Create**. The new Super scene starts with the scenes playing now, each on its own track from 0:00.
+2. Press **Super Scene** in the bank's **New scene** column (with Simple controls: the **▾** beside **+ New scene** → **Super Scene**). Give it a name and press **Create**. The new Super scene starts with the scenes playing now, each on its own track from 0:00.
    - Or right-click a scene → **Create Super Scene**. It takes that scene and the scenes playing now.
-3. Select its tile and press **Edit timeline** (or **Ctrl+E**, or right-click → **Edit Timeline**). The timeline editor takes the place of the 2D layout and the programmer. **◂ Layout** goes back.
+3. Select its tile and press **Edit timeline** (or **Ctrl+E**, or right-click → **Edit Timeline**). The timeline editor takes the place of the 2D layout and the programmer. **Layout** goes back.
 
-You can also open the editor with **Timeline** in the layout toolbar (with simple controls: **View ▾** → **Timeline**).
+You can also open the editor with **Timeline** in the layout toolbar (with Simple controls: **View ▾** → **Timeline**).
 
 ## The editor
 
@@ -24,7 +24,7 @@ You can also open the editor with **Timeline** in the layout toolbar (with simpl
 - At the end of the length: **Loop** (start over), **Hold** (stay on the last moment), or **Release** (release the Super scene with its fade out). These need a **Length** first.
 - **Timecode**: follow timecode (see below).
 - **Snap** to the grid. Hold **Alt** while dragging to place freely.
-- Zoom with **−** and **+**, or **Ctrl + mouse wheel**.
+- Zoom with **−** and **+**, **Ctrl + mouse wheel**, or a pinch on a trackpad.
 - **+ Audio** adds a song, and **+ Track** adds an empty track at the bottom.
 
 ### Tracks
@@ -37,6 +37,7 @@ Right-click a track for **Add scene at…**, **Add track below**, and **Delete t
 
 - **Drag a scene's ⠿ grip** from the bank onto a track, or right-click a track → **Add scene at…**.
 - **Drag** a block to move it, including to another track. **Drag its right edge** to set its length.
+- From the keyboard, Tab to a block: the arrow keys move it, and **Shift+arrow** sets its length.
 - Select a block to edit it in the inspector below the tracks:
   - the **scene** it plays,
   - **Start** and **Length** (empty length: it plays to the end of the timeline),
@@ -54,7 +55,7 @@ Turn on **A** on a track to show its **Dimmer** and **Phase** lanes.
 - **Dimmer** scales the track's intensity.
 - **Phase** sets the effects' phase spread, in place of the scene's own Phase.
 
-Click a lane to add a point, and drag points to shape the curve. Double-click a point to delete it. Select a point to type its time (**At**) and its **Level (%)** or **Phase (°)**. **Remove every point** clears the lane.
+Click a lane to add a point, and drag points to shape the curve. Double-click a point to delete it. The **+** in the lane adds a point at the playhead, and the arrow keys move the point that has the focus. Select a point to type its time (**At**) and its **Level (%)** or **Phase (°)**. **Remove every point** clears the lane.
 
 ### Playing from a point
 
